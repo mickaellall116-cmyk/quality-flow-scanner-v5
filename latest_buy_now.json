@@ -2,19 +2,19 @@
   "scanner": "Quality Flow Scanner V5.3",
   "scanner_version": "5.3",
   "rule_version": "2026-09-14-v3",
-  "generated_at": "2026-12-02T17:09:03.620229+00:00",
+  "generated_at": "2026-12-03T18:48:03.662892+00:00",
   "interval": "4h",
   "period": "180d",
-  "signal_bar_close_at": "2026-12-01T16:00:00-05:00",
-  "signal_id": "4h:2026-12-01T16:00:00-05:00:2026-09-14-v3",
+  "signal_bar_close_at": "2026-12-03T12:30:00-05:00",
+  "signal_id": "4h:2026-12-03T12:30:00-05:00:2026-09-14-v3",
   "market_regime": {
     "regime": "RISK-OFF",
     "risk_on": false,
     "score": 30,
     "gate": "CAUTION",
-    "qqq_session_return_pct": 1.829,
-    "spy_session_return_pct": 0.964,
-    "signal_bar_close_at": "2026-12-01T16:00:00-05:00"
+    "qqq_session_return_pct": 1.096,
+    "spy_session_return_pct": 0.1,
+    "signal_bar_close_at": "2026-12-03T12:30:00-05:00"
   },
   "count": 0,
   "results": [],
@@ -22,5 +22,5 @@
   "candidates": [],
   "source": "github-actions",
   "uses_closed_4h_candles": true,
-  "primary_candidates_frozen": true
+  "primary_candidates_frozen": false
 }
