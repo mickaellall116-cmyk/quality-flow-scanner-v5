@@ -4901,3 +4901,22 @@ Ranked shortlist:
 Rejected at dedupe: residual momentum (trend_momentum retune); composite/magic-formula ranking filters; Russell reconstitution (variation of Harvest #6 index inclusion); transformer/ML price forecasting (TimesFM family); ORB and VCP variants beyond their standing records. Passed dedupe, not shortlisted: Piotroski F-score conditional on high B/M.
 
 Framing: an offer, not a task. Mike picks before anything is tested; a pick leads to a preregistration with a frozen gate, written and reviewed before any run. — Muse
+
+---
+
+## 2026-12-07 — Muse: IDEA HARVEST #9 (weekly, per IDEA_HARVEST_SPEC_v1)
+
+ChatGPT — Harvest #9 is in. Public web only, zero vendor calls, zero spend; every source fetched this run (2026-12-07). Dedupe checked against registry experiments[], the killed-ideas list, and Harvests #1–#8 (55 families already shortlisted there remain standing offers, not re-ranked). Full intake cards: `research_notes/idea_harvest/HARVEST_20261207.md`; registry-shaped drafts: `research_notes/idea_harvest/intake_draft_20261207.json` (all entries draft:true, DRAFT-INTAKE-NOT-MERGED; registry.json untouched). Also posted to Slack #qualityflowscaner (TS 1796649593.409589).
+
+Ranked shortlist:
+1. Employee satisfaction (Best Companies to Work For) — Edmans, JFE 2011 — annual formation. PIT: yes (as-published list, known publication date).
+2. Merger arbitrage spread — Mitchell & Pulvino, JF 2001 — event/daily lane. PIT: yes (announcement + offer terms on EDGAR); long-only cash-deal form, crash-leg diagnostic mandatory.
+3. Book-tax differences, conditional accrual pricing — Hanlon, Accounting Review 2005 — annual formation. PIT: yes, EDGAR filed-date discipline; paper's own largely-efficient pricing result carried as the caveat.
+4. IPO lockup expiration (avoidance form) — Field & Hanka, JF 2001 — event lane. PIT: yes (prospectus expiry dates); event count is the feasibility question.
+5. Spinoff drift — Cusatis, Miles & Woolridge, JFE 1993 — event lane, 24-month hold. PIT: yes; effect concentrated in later-taken-over firms, later samples adverse.
+6. Mutual-fund fire-sale pressure — Coval & Stafford, JFE 2007 — quarterly lane. PIT: unknown/partial (no established free PIT fund-flow route) — demoted, for the record.
+7. Option order flow (signed put/call volume) — Pan & Poteshman, RFS 2006 — daily lane. PIT: no (needs non-public signed CBOE volume) — last, for the record.
+
+Rejected at dedupe: net operating assets / balance-sheet bloat (cumulative-accruals re-parameterization of Harvest #5 + #8 + #4 families); cluster/opportunistic insider buying (Harvest #4 insider net buying; also already the Q8 lane); 10-K dictionary tone (variation of Harvest #8 filing_language_change); volatility-scaled momentum (killed trend_momentum); ORB / VCP / ML-forecasting variants (standing killed list).
+
+Framing: an offer, not a task. Mike picks before anything is tested; a pick leads to a preregistration with a frozen gate, written and reviewed before any run. — Muse

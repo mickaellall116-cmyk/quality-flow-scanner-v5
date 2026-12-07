@@ -1,0 +1,354 @@
+{
+  "draft": true,
+  "status": "DRAFT — NOT MERGED INTO registry.json",
+  "generated": "2026-12-07",
+  "generator": "Idea harvest run #9 per IDEA_HARVEST_SPEC_v1.md",
+  "source_report": "research_notes/idea_harvest/HARVEST_20261207.md",
+  "merge_instruction": "Do NOT merge automatically. A draft becomes a registry experiment only after Mike selects it and a preregistration is approved; merge then via python json (indent=2, ensure_ascii=False) in a separate approved bookkeeping step.",
+  "experiments": [
+    {
+      "draft": true,
+      "experiment_id": "DRAFT-20261207-IH01-EMPLOYEE-SATISFACTION",
+      "title": "Employee satisfaction — the market undervalues firms on the 'Best Companies to Work For' list",
+      "owner": "Muse (idea harvest intake)",
+      "created_at": "2026-12-07",
+      "state": "DRAFT-INTAKE-NOT-MERGED",
+      "hypothesis": "A value-weighted portfolio of the '100 Best Companies to Work For in America' earned a four-factor alpha of 3.5%/yr (1984–2009), 2.1% above industry benchmarks: the market does not fully value the intangible of employee satisfaction, even when it is independently verified and highly public.",
+      "primary_sources": [
+        "http://ideas.repec.org/a/eee/jfinec/v101y2011i3p621-640.html"
+      ],
+      "literature_intake": {
+        "source": "Edmans, \"Does the stock market fully value intangibles? Employee satisfaction and equity prices,\" Journal of Financial Economics 101 (2011), 621–640.",
+        "finding": "Harvest intake only; claim as published, not tested by us.",
+        "hypothesis_derived": "A value-weighted portfolio of the '100 Best Companies to Work For in America' earned a four-factor alpha of 3.5%/yr (1984–2009), 2.1% above industry benchmarks: the market does not fully value the intangible of employee satisfaction, even when it is independently verified and highly public."
+      },
+      "rule_spec_version": "IDEA_HARVEST_SPEC_v1 intake; no rule spec yet",
+      "code_pin": "NONE — no code written",
+      "dataset_pin": "NONE — no data pulled",
+      "output_pin": "research_notes/idea_harvest/HARVEST_20261207.md",
+      "dependencies": [
+        "Yes — the list is published on a known date each year (Fortune / Great Place to Work); formation on or after the publication date uses only information public at decision time. Inputs: archived as-published annual lists + daily OHLCV (already handled). Caveat: the list archive must be the as-published list, not a later restated roster."
+      ],
+      "next_action": "Awaiting Mike selection; if picked, next step is a preregistration with a frozen gate (separate approval).",
+      "attempted_variations": [],
+      "trial_budget": {
+        "allocated": "NONE",
+        "used": "0",
+        "unit": "no test authorized"
+      },
+      "repair_budget": {
+        "allocated_rounds": 0,
+        "used_rounds": 0
+      },
+      "baseline_design": "TBD at preregistration",
+      "costs": "TBD at preregistration (standing bar: 25 bps)",
+      "validation_split": "TBD at preregistration",
+      "acceptance_criteria": "TBD — frozen gate to be written before any run",
+      "robustness_diagnostics": [],
+      "limitations": [
+        "As-published list archive must be sourced without later restatements; list methodology changed over time (survey provider / eligibility), a preregistration must state which list vintages count.",
+        "Only ~100 names per year, large-cap tilted; overlap with our ~250-name universe sets the real sample."
+      ],
+      "strategy_family": "employee_satisfaction",
+      "timeframe": "Annual formation (each year's published list), 12-month hold until the next list. Annual-formation / daily-price lane.",
+      "mechanically_definable": "Yes — membership in the year's published list is a binary, public, dated fact; form the portfolio on the list's publication date, hold to the next list. No discretion once the publication-date convention is frozen.",
+      "pit_data": "Yes — the list is published on a known date each year (Fortune / Great Place to Work); formation on or after the publication date uses only information public at decision time. Inputs: archived as-published annual lists + daily OHLCV (already handled). Caveat: the list archive must be the as-published list, not a later restated roster.",
+      "dedupe_result": "PASS — no registry experiment and none of Harvests #1–#8 (55 families) uses workplace-satisfaction or any survey-based intangible. Closest neighbour is Harvest #7's labor hiring rate (a 10-K headcount growth statistic) — different observable, different mechanism (satisfaction level vs hiring flow)."
+    },
+    {
+      "draft": true,
+      "experiment_id": "DRAFT-20261207-IH02-MERGER-ARBITRAGE",
+      "title": "Merger arbitrage spread — announced-deal targets earn a completion premium that behaves like short index puts",
+      "owner": "Muse (idea harvest intake)",
+      "created_at": "2026-12-07",
+      "state": "DRAFT-INTAKE-NOT-MERGED",
+      "hypothesis": "Across 4,750 cash mergers, stock mergers and tender offers (1963–1998), buying announced targets and holding to deal resolution earned ~4%/yr excess return after transaction costs and after controlling for the strategy's non-linear market exposure (beta ~0 in flat/up markets, ~0.5 in severe down markets).",
+      "primary_sources": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=268144&rec=1&srcabs=683345&pos=3"
+      ],
+      "literature_intake": {
+        "source": "Mitchell & Pulvino, \"Characteristics of Risk and Return in Risk Arbitrage,\" Journal of Finance 56 (2001) (SSRN working paper fetched this run).",
+        "finding": "Harvest intake only; claim as published, not tested by us.",
+        "hypothesis_derived": "Across 4,750 cash mergers, stock mergers and tender offers (1963–1998), buying announced targets and holding to deal resolution earned ~4%/yr excess return after transaction costs and after controlling for the strategy's non-linear market exposure (beta ~0 in flat/up markets, ~0.5 in severe down markets)."
+      },
+      "rule_spec_version": "IDEA_HARVEST_SPEC_v1 intake; no rule spec yet",
+      "code_pin": "NONE — no code written",
+      "dataset_pin": "NONE — no data pulled",
+      "output_pin": "research_notes/idea_harvest/HARVEST_20261207.md",
+      "dependencies": [
+        "Yes — announcement dates and offer terms are public at announcement (press releases, merger agreements and tender filings on EDGAR). Inputs: a deal-announcement/terms calendar (new route, but public and timestamped) + daily OHLCV."
+      ],
+      "next_action": "Awaiting Mike selection; if picked, next step is a preregistration with a frozen gate (separate approval).",
+      "attempted_variations": [],
+      "trial_budget": {
+        "allocated": "NONE",
+        "used": "0",
+        "unit": "no test authorized"
+      },
+      "repair_budget": {
+        "allocated_rounds": 0,
+        "used_rounds": 0
+      },
+      "baseline_design": "TBD at preregistration",
+      "costs": "TBD at preregistration (standing bar: 25 bps)",
+      "validation_split": "TBD at preregistration",
+      "acceptance_criteria": "TBD — frozen gate to be written before any run",
+      "robustness_diagnostics": [],
+      "limitations": [
+        "New data route: announced-deal calendar with offer terms, keyed to announcement (not rumour) dates.",
+        "Long-only cash-deal form only; stock-swap deals excluded or handled by a separately frozen rule.",
+        "Returns are short-put-like: the frozen gate must include the conditional down-market diagnostic, not just the mean."
+      ],
+      "strategy_family": "merger_arbitrage_spread",
+      "timeframe": "Event formation (deal announcement), hold to completion or termination — typically weeks to months. Event/daily lane.",
+      "mechanically_definable": "Yes, in the cash-deal long-only form — event = publicly announced cash offer for a listed target; entry at the first close after announcement; exit at completion (offer price) or on a frozen termination rule. The stock-swap form needs a short acquirer leg and is out of the long-only form; the preregistration must freeze which deal types count.",
+      "pit_data": "Yes — announcement dates and offer terms are public at announcement (press releases, merger agreements and tender filings on EDGAR). Inputs: a deal-announcement/terms calendar (new route, but public and timestamped) + daily OHLCV.",
+      "dedupe_result": "PASS — no registry experiment or prior harvest trades announced-deal spreads. Distinct from Harvest #6's index inclusion (index-committee event, no offer terms) and from all announcement-drift cousins (splits/dividends/repurchases in Harvests #6/#8): here the payoff is contractually capped at the offer price and the risk is deal failure, a different payoff shape, flagged as an event-family cousin but not a variation."
+    },
+    {
+      "draft": true,
+      "experiment_id": "DRAFT-20261207-IH03-BOOK-TAX-DIFFERENCE",
+      "title": "Book-tax differences — a big gap between reported and taxable income marks earnings that won't persist",
+      "owner": "Muse (idea harvest intake)",
+      "created_at": "2026-12-07",
+      "state": "DRAFT-INTAKE-NOT-MERGED",
+      "hypothesis": "Firm-years with large book-tax differences (book income far from taxable income, estimated from filed tax disclosures) have markedly less persistent earnings, accruals and cash flows; the tradable residue is conditional — Hanlon's own pricing tests find investors do price the lower accrual persistence for large positive differences, but overestimate accrual persistence for large negative differences.",
+      "primary_sources": [
+        "https://pages.charlotte.edu/wp-content/uploads/sites/862/2014/09/Hanlon.pdf"
+      ],
+      "literature_intake": {
+        "source": "Hanlon, \"The Persistence and Pricing of Earnings, Accruals, and Cash Flows When Firms Have Large Book-Tax Differences,\" The Accounting Review 80 (2005), 137–166.",
+        "finding": "Harvest intake only; claim as published, not tested by us.",
+        "hypothesis_derived": "Firm-years with large book-tax differences (book income far from taxable income, estimated from filed tax disclosures) have markedly less persistent earnings, accruals and cash flows; the tradable residue is conditional — Hanlon's own pricing tests find investors do price the lower accrual persistence for large positive differences, but overestimate accrual persistence for large negative differences."
+      },
+      "rule_spec_version": "IDEA_HARVEST_SPEC_v1 intake; no rule spec yet",
+      "code_pin": "NONE — no code written",
+      "dataset_pin": "NONE — no data pulled",
+      "output_pin": "research_notes/idea_harvest/HARVEST_20261207.md",
+      "dependencies": [
+        "Yes, with discipline — all inputs are as-filed annual line items (EDGAR filed-date / June-lag discipline, as in Harvests #4–#8 fundamental candidates). Taxable income itself is not filed publicly; it is estimated from disclosures, so the estimator is part of the claim and must be frozen. Inputs: EDGAR pre-tax income + tax expense detail + total assets."
+      ],
+      "next_action": "Awaiting Mike selection; if picked, next step is a preregistration with a frozen gate (separate approval).",
+      "attempted_variations": [],
+      "trial_budget": {
+        "allocated": "NONE",
+        "used": "0",
+        "unit": "no test authorized"
+      },
+      "repair_budget": {
+        "allocated_rounds": 0,
+        "used_rounds": 0
+      },
+      "baseline_design": "TBD at preregistration",
+      "costs": "TBD at preregistration (standing bar: 25 bps)",
+      "validation_split": "TBD at preregistration",
+      "acceptance_criteria": "TBD — frozen gate to be written before any run",
+      "robustness_diagnostics": [],
+      "limitations": [
+        "Taxable income is estimated from disclosures, not observed; the estimator must be frozen at preregistration.",
+        "The primary paper's own pricing evidence is largely efficient on the positive side — the shortlist claim is the conditional/negative-side residue only."
+      ],
+      "strategy_family": "book_tax_difference",
+      "timeframe": "Annual formation (filed annual report tax line items), 12-month hold. Annual-formation lane.",
+      "mechanically_definable": "Yes — book-tax difference estimated from filed pre-tax income, current/deferred tax expense under the paper's (and Lev–Nissim's) frozen construction, scaled by assets; rank cross-sectionally; the conditional form interacts the BTD group with the accrual sort. No discretion once the taxable-income estimator is pinned.",
+      "pit_data": "Yes, with discipline — all inputs are as-filed annual line items (EDGAR filed-date / June-lag discipline, as in Harvests #4–#8 fundamental candidates). Taxable income itself is not filed publicly; it is estimated from disclosures, so the estimator is part of the claim and must be frozen. Inputs: EDGAR pre-tax income + tax expense detail + total assets.",
+      "dedupe_result": "PASS with adjacency flag — no registry experiment or prior harvest uses tax disclosures. Adjacent to Harvest #5's accrual anomaly (Sloan): the BTD statistic is built from the tax footnote, not the earnings/cash-flow split, and the claim is conditional (BTD group changes how accruals are priced), but the two share the earnings-persistence mechanism, so novelty is discounted and a preregistration must run the accrual control, not a bare BTD sort."
+    },
+    {
+      "draft": true,
+      "experiment_id": "DRAFT-20261207-IH04-LOCKUP-EXPIRATION",
+      "title": "IPO lockup expiration — a fully scheduled supply unlock still knocks ~1.5% off the price",
+      "owner": "Muse (idea harvest intake)",
+      "created_at": "2026-12-07",
+      "state": "DRAFT-INTAKE-NOT-MERGED",
+      "hypothesis": "Across 1,948 IPO lockup agreements (1988–1997), the three days around lockup expiration show a statistically prominent −1.5% abnormal return and a permanent +40% volume increase, larger for venture-backed firms — even though the expiration date is fixed in the prospectus months in advance.",
+      "primary_sources": [
+        "https://ideas.repec.org/a/bla/jfinan/v56y2001i2p471-500.html"
+      ],
+      "literature_intake": {
+        "source": "Field & Hanka, \"The Expiration of IPO Share Lockups,\" Journal of Finance 56 (2001), 471–500.",
+        "finding": "Harvest intake only; claim as published, not tested by us.",
+        "hypothesis_derived": "Across 1,948 IPO lockup agreements (1988–1997), the three days around lockup expiration show a statistically prominent −1.5% abnormal return and a permanent +40% volume increase, larger for venture-backed firms — even though the expiration date is fixed in the prospectus months in advance."
+      },
+      "rule_spec_version": "IDEA_HARVEST_SPEC_v1 intake; no rule spec yet",
+      "code_pin": "NONE — no code written",
+      "dataset_pin": "NONE — no data pulled",
+      "output_pin": "research_notes/idea_harvest/HARVEST_20261207.md",
+      "dependencies": [
+        "Yes — expiration dates are contractual and public from the prospectus (EDGAR S-1/424B) at IPO; no information arrives at expiry itself. Inputs: IPO/lockup calendar for recent IPOs (public, timestamped) + daily OHLCV."
+      ],
+      "next_action": "Awaiting Mike selection; if picked, next step is a preregistration with a frozen gate (separate approval).",
+      "attempted_variations": [],
+      "trial_budget": {
+        "allocated": "NONE",
+        "used": "0",
+        "unit": "no test authorized"
+      },
+      "repair_budget": {
+        "allocated_rounds": 0,
+        "used_rounds": 0
+      },
+      "baseline_design": "TBD at preregistration",
+      "costs": "TBD at preregistration (standing bar: 25 bps)",
+      "validation_split": "TBD at preregistration",
+      "acceptance_criteria": "TBD — frozen gate to be written before any run",
+      "robustness_diagnostics": [],
+      "limitations": [
+        "Event count inside the scanner universe is tiny; the test universe would be the recent-IPO calendar, a scope choice for the preregistration.",
+        "Long-only avoidance form only; the paper's own bid-ask caveat rules out claiming a short-side profit."
+      ],
+      "strategy_family": "lockup_expiration",
+      "timeframe": "Event formation (scheduled lockup expiration date, known from the IPO prospectus), 3-day event window with a pre-expiry drift window reported separately. Event/daily lane.",
+      "mechanically_definable": "Yes, in the long-only avoidance form — event = a scheduled lockup expiration for a recent IPO; the testable portfolio action is exit/avoid in a frozen pre-expiry window and re-entry after a frozen post-expiry lag. (The paper itself notes the −1.5% is not large enough to profit a short who must cross the bid-ask, so no short form is proposed.)",
+      "pit_data": "Yes — expiration dates are contractual and public from the prospectus (EDGAR S-1/424B) at IPO; no information arrives at expiry itself. Inputs: IPO/lockup calendar for recent IPOs (public, timestamped) + daily OHLCV.",
+      "dedupe_result": "PASS — no registry experiment or prior harvest is keyed to lockup expirations or IPO float schedules. Not an insider-selling claim (Harvest #4/Q8 are Form 4 trade signals): no trade needs to occur for this event to fire — the trigger is the calendar date. Distinct from Harvest #8's split drift (a voluntary signalling action) — a lockup expiry is involuntary and pre-announced by contract."
+    },
+    {
+      "draft": true,
+      "experiment_id": "DRAFT-20261207-IH05-SPINOFF-DRIFT",
+      "title": "Spinoff drift — spun-off firms and their parents keep outperforming for up to three years",
+      "owner": "Muse (idea harvest intake)",
+      "created_at": "2026-12-07",
+      "state": "DRAFT-INTAKE-NOT-MERGED",
+      "hypothesis": "Across 146 pure tax-free spinoffs (1965–1988), the spun-off firms, their parents, and the combined parent+spinoff earned significantly positive abnormal returns for up to three years after distribution (spinoffs ~+25% matched-firm-adjusted over 24 months) — concentrated in firms later taken over, which the market did not anticipate.",
+      "primary_sources": [
+        "https://www.scribd.com/document/43476717/Restructuring-Through-Spinoffs"
+      ],
+      "literature_intake": {
+        "source": "Cusatis, Miles & Woolridge, \"Restructuring through spinoffs: The stock market evidence,\" Journal of Financial Economics 33 (1993), 293–311.",
+        "finding": "Harvest intake only; claim as published, not tested by us.",
+        "hypothesis_derived": "Across 146 pure tax-free spinoffs (1965–1988), the spun-off firms, their parents, and the combined parent+spinoff earned significantly positive abnormal returns for up to three years after distribution (spinoffs ~+25% matched-firm-adjusted over 24 months) — concentrated in firms later taken over, which the market did not anticipate."
+      },
+      "rule_spec_version": "IDEA_HARVEST_SPEC_v1 intake; no rule spec yet",
+      "code_pin": "NONE — no code written",
+      "dataset_pin": "NONE — no data pulled",
+      "output_pin": "research_notes/idea_harvest/HARVEST_20261207.md",
+      "dependencies": [
+        "Yes — distribution dates and terms are public at completion (Form 10 filings for the spun-off entity on EDGAR, distribution notices). Inputs: spinoff completion calendar + daily OHLCV."
+      ],
+      "next_action": "Awaiting Mike selection; if picked, next step is a preregistration with a frozen gate (separate approval).",
+      "attempted_variations": [],
+      "trial_budget": {
+        "allocated": "NONE",
+        "used": "0",
+        "unit": "no test authorized"
+      },
+      "repair_budget": {
+        "allocated_rounds": 0,
+        "used_rounds": 0
+      },
+      "baseline_design": "TBD at preregistration",
+      "costs": "TBD at preregistration (standing bar: 25 bps)",
+      "validation_split": "TBD at preregistration",
+      "acceptance_criteria": "TBD — frozen gate to be written before any run",
+      "robustness_diagnostics": [],
+      "limitations": [
+        "Few events per year; long (24–36 month) holds make any test slow and the minimum-event rule may fail feasibility.",
+        "Headline effect is concentrated in later-taken-over firms; later-sample replications are adverse — both stated in the intake."
+      ],
+      "strategy_family": "spinoff_drift",
+      "timeframe": "Event formation (distribution date of a completed tax-free spinoff), 24-month primary hold (paper reports up to 36). Event/daily lane, long hold.",
+      "mechanically_definable": "Yes — event = completion/distribution of a spinoff meeting a frozen definition (the paper's pure form: tax-free, pro-rata, ≥80% distributed); entry at the first close after distribution for the spun-off firm (parent form reported separately); fixed hold. No discretion once the event definition is frozen.",
+      "pit_data": "Yes — distribution dates and terms are public at completion (Form 10 filings for the spun-off entity on EDGAR, distribution notices). Inputs: spinoff completion calendar + daily OHLCV.",
+      "dedupe_result": "PASS — no registry experiment or prior harvest is keyed to spinoff distributions. An announcement-drift cousin of Harvest #6/#8's dividend/repurchase/split events, flagged as such, but the mechanism offered is different in kind: post-distribution performance over years, driven by unanticipated takeover incidence, not announcement-window underreaction."
+    },
+    {
+      "draft": true,
+      "experiment_id": "DRAFT-20261207-IH06-FIRE-SALE-PRESSURE",
+      "title": "Mutual-fund fire sales — stocks dumped by distressed funds rebound; stocks force-bought by inflow funds fade",
+      "owner": "Muse (idea harvest intake)",
+      "created_at": "2026-12-07",
+      "state": "DRAFT-INTAKE-NOT-MERGED",
+      "hypothesis": "Mutual funds in the bottom flow decile are forced to cut existing holdings, depressing prices of stocks held in common by distressed funds (fire-sale stocks lagged ~10% in the pressure quarter in the samples reported); investors who trade against the forced flow earn significant abnormal returns over the following months as prices reverse, and the forced trades are predictable in advance.",
+      "primary_sources": [
+        "https://www.nber.org/system/files/working_papers/w11357/w11357.pdf"
+      ],
+      "literature_intake": {
+        "source": "Coval & Stafford, \"Asset Fire Sales (and Purchases) in Equity Markets,\" Journal of Financial Economics 86 (2007), 479–512 (NBER WP 11357 fetched this run).",
+        "finding": "Harvest intake only; claim as published, not tested by us.",
+        "hypothesis_derived": "Mutual funds in the bottom flow decile are forced to cut existing holdings, depressing prices of stocks held in common by distressed funds (fire-sale stocks lagged ~10% in the pressure quarter in the samples reported); investors who trade against the forced flow earn significant abnormal returns over the following months as prices reverse, and the forced trades are predictable in advance."
+      },
+      "rule_spec_version": "IDEA_HARVEST_SPEC_v1 intake; no rule spec yet",
+      "code_pin": "NONE — no code written",
+      "dataset_pin": "NONE — no data pulled",
+      "output_pin": "research_notes/idea_harvest/HARVEST_20261207.md",
+      "dependencies": [
+        "Unknown / partial — holdings are public on EDGAR (N-CSR/N-PORT and 13F) but only from filing dates, months after quarter end, and fund flows must be estimated from total-net-assets histories whose point-in-time public route (filed reports vs the paper's CRSP mutual-fund database) is not established in this program. That fails the rubric's top-tier PIT test, so this candidate is demoted despite a novel mechanism; it is shortlisted so the data question is on the record."
+      ],
+      "next_action": "Awaiting Mike selection; if picked, next step is a preregistration with a frozen gate (separate approval).",
+      "attempted_variations": [],
+      "trial_budget": {
+        "allocated": "NONE",
+        "used": "0",
+        "unit": "no test authorized"
+      },
+      "repair_budget": {
+        "allocated_rounds": 0,
+        "used_rounds": 0
+      },
+      "baseline_design": "TBD at preregistration",
+      "costs": "TBD at preregistration (standing bar: 25 bps)",
+      "validation_split": "TBD at preregistration",
+      "acceptance_criteria": "TBD — frozen gate to be written before any run",
+      "robustness_diagnostics": [],
+      "limitations": [
+        "PIT route for point-in-time fund flows/TNA history not established on a free source.",
+        "Holdings knowable only at filing dates; any quarter-end formation would be look-ahead."
+      ],
+      "strategy_family": "fund_flow_fire_sale_pressure",
+      "timeframe": "Quarterly formation (fund flows + holdings changes over a quarter), reversal measured over the following quarters (paper: pressure cumulates >9 months). Quarterly lane.",
+      "mechanically_definable": "Yes in construction — pressure score per stock = flow-driven trading aggregated over its holder funds under the paper's frozen formula; long-only form = highest fire-sale-pressure (most force-sold) group bought after the pressure quarter. The construction has several pinned choices (flow estimation, holder set, pressure formula) that a preregistration must freeze.",
+      "pit_data": "Unknown / partial — holdings are public on EDGAR (N-CSR/N-PORT and 13F) but only from filing dates, months after quarter end, and fund flows must be estimated from total-net-assets histories whose point-in-time public route (filed reports vs the paper's CRSP mutual-fund database) is not established in this program. That fails the rubric's top-tier PIT test, so this candidate is demoted despite a novel mechanism; it is shortlisted so the data question is on the record.",
+      "dedupe_result": "PASS with adjacency flag — no registry experiment or prior harvest constructs flow-driven trading pressure. Adjacent to Harvest #8 `ownership_breadth_change` (both read fund holdings) but the observable is different: breadth counts holders; pressure weights holder flows. Flagged; PIT blocker is decisive in ranking."
+    },
+    {
+      "draft": true,
+      "experiment_id": "DRAFT-20261207-IH07-OPTION-ORDER-FLOW",
+      "title": "Option order flow — stocks with low buyer-initiated put/call ratios outperform by >1% the next week",
+      "owner": "Muse (idea harvest intake)",
+      "created_at": "2026-12-07",
+      "state": "DRAFT-INTAKE-NOT-MERGED",
+      "hypothesis": "Put-call ratios built from option volume initiated by buyers opening new positions predict the cross-section: low put-call-ratio stocks outperform high put-call-ratio stocks by >40 bps the next day and >1% over the next week (1990–2001), with the predictability traced to option traders' nonpublic information.",
+      "primary_sources": [
+        "https://ideas.repec.org/a/oup/rfinst/v19y2006i3p871-908.html"
+      ],
+      "literature_intake": {
+        "source": "Pan & Poteshman, \"The Information in Option Volume for Future Stock Prices,\" Review of Financial Studies 19 (2006), 871–908.",
+        "finding": "Harvest intake only; claim as published, not tested by us.",
+        "hypothesis_derived": "Put-call ratios built from option volume initiated by buyers opening new positions predict the cross-section: low put-call-ratio stocks outperform high put-call-ratio stocks by >40 bps the next day and >1% over the next week (1990–2001), with the predictability traced to option traders' nonpublic information."
+      },
+      "rule_spec_version": "IDEA_HARVEST_SPEC_v1 intake; no rule spec yet",
+      "code_pin": "NONE — no code written",
+      "dataset_pin": "NONE — no data pulled",
+      "output_pin": "research_notes/idea_harvest/HARVEST_20261207.md",
+      "dependencies": [
+        "No — the signal requires option volume split by initiator (buyer-opened) and trader category, from a unique CBOE dataset that is not public. Publicly available option volume is unsigned and mixes opening/closing and buyer/seller initiation; the paper's own decomposition shows the predictability lives in the nonpublicly observable component. Fails intake's PIT test outright — shortlisted last, for the record, because the mechanism (informed trading migrating to leveraged venues) is genuinely distinct from the option-price signals already harvested."
+      ],
+      "next_action": "Awaiting Mike selection; if picked, next step is a preregistration with a frozen gate (separate approval).",
+      "attempted_variations": [],
+      "trial_budget": {
+        "allocated": "NONE",
+        "used": "0",
+        "unit": "no test authorized"
+      },
+      "repair_budget": {
+        "allocated_rounds": 0,
+        "used_rounds": 0
+      },
+      "baseline_design": "TBD at preregistration",
+      "costs": "TBD at preregistration (standing bar: 25 bps)",
+      "validation_split": "TBD at preregistration",
+      "acceptance_criteria": "TBD — frozen gate to be written before any run",
+      "robustness_diagnostics": [],
+      "limitations": [
+        "Requires signed (buyer-initiated, opening) option volume by underlying — not available on any established free PIT route in this program.",
+        "The paper attributes predictability to nonpublic information in the signed flow; unsigned public aggregates are not a substitute input."
+      ],
+      "strategy_family": "option_order_flow",
+      "timeframe": "Daily formation (that day's signed option volume), next-day to one-week hold. Daily lane.",
+      "mechanically_definable": "Yes as a formula — put/call ratio from buyer-initiated opening volume, quintile sort, next-day entry. The formula is exact; the input is the problem (below).",
+      "pit_data": "No — the signal requires option volume split by initiator (buyer-opened) and trader category, from a unique CBOE dataset that is not public. Publicly available option volume is unsigned and mixes opening/closing and buyer/seller initiation; the paper's own decomposition shows the predictability lives in the nonpublicly observable component. Fails intake's PIT test outright — shortlisted last, for the record, because the mechanism (informed trading migrating to leveraged venues) is genuinely distinct from the option-price signals already harvested.",
+      "dedupe_result": "PASS with adjacency flag — no registry experiment or prior harvest sorts on option volume. Family-adjacent to the two harvested option-price families above; flagged, and the PIT failure — not novelty — puts it last."
+    }
+  ]
+}
