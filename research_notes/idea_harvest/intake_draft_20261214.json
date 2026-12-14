@@ -1,0 +1,353 @@
+{
+  "draft": true,
+  "status": "DRAFT — NOT MERGED INTO registry.json",
+  "generated": "2026-12-14",
+  "generator": "Idea harvest run #10 per IDEA_HARVEST_SPEC_v1.md",
+  "source_report": "research_notes/idea_harvest/HARVEST_20261214.md",
+  "merge_instruction": "Do NOT merge automatically. A draft becomes a registry experiment only after Mike selects it and a preregistration is approved; merge then via python json (indent=2, ensure_ascii=False) in a separate approved bookkeeping step.",
+  "experiments": [
+    {
+      "draft": true,
+      "experiment_id": "DRAFT-20261214-IH01-SALIENCE",
+      "title": "Salience theory value — stocks whose most striking past-month returns were losses earn more next month",
+      "owner": "Muse (idea harvest intake)",
+      "created_at": "2026-12-14",
+      "state": "DRAFT-INTAKE-NOT-MERGED",
+      "hypothesis": "Stocks with salient upsides (past-month daily returns that stand out positively vs the market) are overvalued and earn low subsequent returns, while stocks with salient downsides are undervalued and earn high subsequent returns; the high-minus-low salience (ST) decile spread was -1.28%/mo equal-weighted and -0.60%/mo value-weighted (1931-2015 in the published tests).",
+      "primary_sources": [
+        "https://ideas.repec.org/a/eee/jfinec/v140y2021i2p460-483.html"
+      ],
+      "literature_intake": {
+        "source": "Cosemans & Frehen, \"Salience theory and stock prices: Empirical evidence,\" Journal of Financial Economics 140 (2021), 460-483.",
+        "finding": "Harvest intake only; claim as published, not tested by us.",
+        "hypothesis_derived": "Stocks with salient upsides (past-month daily returns that stand out positively vs the market) are overvalued and earn low subsequent returns, while stocks with salient downsides are undervalued and earn high subsequent returns; the high-minus-low salience (ST) decile spread was -1.28%/mo equal-weighted and -0.60%/mo value-weighted (1931-2015 in the published tests)."
+      },
+      "rule_spec_version": "IDEA_HARVEST_SPEC_v1 intake; no rule spec yet",
+      "code_pin": "NONE — no code written",
+      "dataset_pin": "NONE — no data pulled",
+      "output_pin": "research_notes/idea_harvest/HARVEST_20261214.md",
+      "dependencies": [
+        "Yes — inputs are only past daily OHLCV for the stock and the market index, both known at formation. Inputs: daily OHLCV (already handled) + an equal-weighted market proxy frozen at preregistration."
+      ],
+      "next_action": "Awaiting Mike selection; if picked, next step is a preregistration with a frozen gate (separate approval).",
+      "attempted_variations": [],
+      "trial_budget": {
+        "allocated": "NONE",
+        "used": "0",
+        "unit": "no test authorized"
+      },
+      "repair_budget": {
+        "allocated_rounds": 0,
+        "used_rounds": 0
+      },
+      "baseline_design": "TBD at preregistration",
+      "costs": "TBD at preregistration (standing bar: 25 bps)",
+      "validation_split": "TBD at preregistration",
+      "acceptance_criteria": "TBD — frozen gate to be written before any run",
+      "robustness_diagnostics": [],
+      "limitations": [
+        "Needs a frozen equal-weighted market proxy; using only our ~250-name universe as the proxy vs a broad index is a preregistration choice that changes the statistic.",
+        "Formation is monthly, so in a ~250-name universe the per-month cross-section is thin for deciles; quintiles or a broader price universe must be frozen before any run."
+      ],
+      "strategy_family": "salience_theory_value",
+      "timeframe": "Monthly formation (salience computed from daily returns over the past month vs the equal-weighted market), 1-month hold. Daily/monthly lane.",
+      "mechanically_definable": "Yes — ST is a closed-form salience-weighted minus equal-weighted return statistic over the prior month's daily returns under the paper's frozen weighting function; quintile/decile sort, no discretion once the weighting parameters and market proxy are pinned.",
+      "pit_data": "Yes — inputs are only past daily OHLCV for the stock and the market index, both known at formation. Inputs: daily OHLCV (already handled) + an equal-weighted market proxy frozen at preregistration.",
+      "dedupe_result": "PASS with adjacency flag — no registry experiment and none of Harvests #1-#9 (64 families) computes a salience-weighted return distribution. Closest neighbours are `lottery_max`, `expected_idiosyncratic_skewness` and `conditional_skewness_coskewness`; the authors themselves separate salience from lottery demand, and the statistic is mechanically different (rank-weighted distribution vs one maximum return)."
+    },
+    {
+      "draft": true,
+      "experiment_id": "DRAFT-20261214-IH02-PROSPECT-TK",
+      "title": "Prospect theory (TK) value — stocks whose 5-year return distribution looks like a good gamble earn less next month",
+      "owner": "Muse (idea harvest intake)",
+      "created_at": "2026-12-14",
+      "state": "DRAFT-INTAKE-NOT-MERGED",
+      "hypothesis": "When investors represent a stock by its past return distribution and evaluate it with Tversky-Kahneman prospect theory, stocks with a high prospect-theory value (an attractive, positively-skewed gamble profile) are bid up and earn low subsequent returns, and low-TK-value stocks earn high subsequent returns — in the U.S. and in a majority of 46 other markets.",
+      "primary_sources": [
+        "https://ideas.repec.org/a/oup/rfinst/v29y2016i11p3068-3107..html"
+      ],
+      "literature_intake": {
+        "source": "Barberis, Mukherjee & Wang, \"Prospect Theory and Stock Returns: An Empirical Test,\" Review of Financial Studies 29 (2016), 3068-3107.",
+        "finding": "Harvest intake only; claim as published, not tested by us.",
+        "hypothesis_derived": "When investors represent a stock by its past return distribution and evaluate it with Tversky-Kahneman prospect theory, stocks with a high prospect-theory value (an attractive, positively-skewed gamble profile) are bid up and earn low subsequent returns, and low-TK-value stocks earn high subsequent returns — in the U.S. and in a majority of 46 other markets."
+      },
+      "rule_spec_version": "IDEA_HARVEST_SPEC_v1 intake; no rule spec yet",
+      "code_pin": "NONE — no code written",
+      "dataset_pin": "NONE — no data pulled",
+      "output_pin": "research_notes/idea_harvest/HARVEST_20261214.md",
+      "dependencies": [
+        "Yes — inputs are only past monthly returns in excess of the market, known at formation. Inputs: monthly OHLCV history (already handled, derived from daily) + market monthly return."
+      ],
+      "next_action": "Awaiting Mike selection; if picked, next step is a preregistration with a frozen gate (separate approval).",
+      "attempted_variations": [],
+      "trial_budget": {
+        "allocated": "NONE",
+        "used": "0",
+        "unit": "no test authorized"
+      },
+      "repair_budget": {
+        "allocated_rounds": 0,
+        "used_rounds": 0
+      },
+      "baseline_design": "TBD at preregistration",
+      "costs": "TBD at preregistration (standing bar: 25 bps)",
+      "validation_split": "TBD at preregistration",
+      "acceptance_criteria": "TBD — frozen gate to be written before any run",
+      "robustness_diagnostics": [],
+      "limitations": [
+        "Requires 60 months of monthly history per name, so newer listings drop out; the eligible subset of our ~250-name universe must be stated at preregistration.",
+        "TK value correlates with past skewness/volatility by construction; without the frozen controls a pass would be uninterpretable."
+      ],
+      "strategy_family": "prospect_theory_tk_value",
+      "timeframe": "Monthly formation (TK value computed from the distribution of monthly excess returns over the previous 5 years), 1-month hold. Monthly/daily lane.",
+      "mechanically_definable": "Yes — TK value is the published closed-form prospect-theory functional (fixed value-function and probability-weighting parameters from Tversky-Kahneman 1992) applied to the 60-month return distribution; no discretion once those published parameters are adopted verbatim.",
+      "pit_data": "Yes — inputs are only past monthly returns in excess of the market, known at formation. Inputs: monthly OHLCV history (already handled, derived from daily) + market monthly return.",
+      "dedupe_result": "PASS with adjacency flag — no registry experiment or prior harvest computes a prospect-theory valuation of a return distribution. Distinct from Grinblatt-Han capital-gains-overhang momentum (not harvested as such, and a different construction: a reference-price gain measure, not a TK functional)."
+    },
+    {
+      "draft": true,
+      "experiment_id": "DRAFT-20261214-IH03-INDUSTRY-CONCENTRATION",
+      "title": "Industry concentration — firms in competitive (low-HHI) industries earn higher returns than firms in concentrated ones",
+      "owner": "Muse (idea harvest intake)",
+      "created_at": "2026-12-14",
+      "state": "DRAFT-INTAKE-NOT-MERGED",
+      "hypothesis": "Firms in more concentrated industries earn lower returns, even after controlling for size, book-to-market, momentum and other determinants; the authors attribute this to barriers to entry insulating concentrated-industry firms from distress risk, or to less innovation risk in concentrated industries.",
+      "primary_sources": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=479726"
+      ],
+      "literature_intake": {
+        "source": "Hou & Robinson, \"Industry Concentration and Average Stock Returns,\" Journal of Finance 61 (2006), 1927-1956 (SSRN Dice Center WP 2003-30 fetched this run).",
+        "finding": "Harvest intake only; claim as published, not tested by us.",
+        "hypothesis_derived": "Firms in more concentrated industries earn lower returns, even after controlling for size, book-to-market, momentum and other determinants; the authors attribute this to barriers to entry insulating concentrated-industry firms from distress risk, or to less innovation risk in concentrated industries."
+      },
+      "rule_spec_version": "IDEA_HARVEST_SPEC_v1 intake; no rule spec yet",
+      "code_pin": "NONE — no code written",
+      "dataset_pin": "NONE — no data pulled",
+      "output_pin": "research_notes/idea_harvest/HARVEST_20261214.md",
+      "dependencies": [
+        "Yes, with the standard filing discipline — annual sales are as-filed 10-K line items used only after filing (EDGAR filed-date / June-lag discipline, as in Harvests #4-#9 fundamental candidates). Inputs: EDGAR annual sales + SIC/industry code per firm + daily OHLCV."
+      ],
+      "next_action": "Awaiting Mike selection; if picked, next step is a preregistration with a frozen gate (separate approval).",
+      "attempted_variations": [],
+      "trial_budget": {
+        "allocated": "NONE",
+        "used": "0",
+        "unit": "no test authorized"
+      },
+      "repair_budget": {
+        "allocated_rounds": 0,
+        "used_rounds": 0
+      },
+      "baseline_design": "TBD at preregistration",
+      "costs": "TBD at preregistration (standing bar: 25 bps)",
+      "validation_split": "TBD at preregistration",
+      "acceptance_criteria": "TBD — frozen gate to be written before any run",
+      "robustness_diagnostics": [],
+      "limitations": [
+        "HHI computed on a ~250-name scanner universe would be badly understated/mis-ranked; the honest test universe is the full listed universe's filed sales, which is a bigger EDGAR pull — feasibility of the universe, not the statistic, is the preregistration question.",
+        "Risk-based explanation in the paper itself: a positive result may be a priced risk premium, not mispricing — the gate measures the return claim as published, either way."
+      ],
+      "strategy_family": "industry_concentration_hhi",
+      "timeframe": "Annual formation (industry Herfindahl index from firms' annual sales by 3-digit SIC industry), 12-month hold. Annual-formation / daily-price lane.",
+      "mechanically_definable": "Yes — HHI is a closed-form sum of squared sales shares within a frozen industry classification; assign each firm its industry HHI, sort, hold. No discretion once the classification, the sales universe and the formation lag are pinned.",
+      "pit_data": "Yes, with the standard filing discipline — annual sales are as-filed 10-K line items used only after filing (EDGAR filed-date / June-lag discipline, as in Harvests #4-#9 fundamental candidates). Inputs: EDGAR annual sales + SIC/industry code per firm + daily OHLCV.",
+      "dedupe_result": "PASS — no registry experiment or prior harvest uses industry concentration or any product-market competition measure. Not an industry-momentum claim: Harvest #3's `industry_lead_lag_diffusion` is a return-diffusion timing claim within linked industries; this is a level sort on sales concentration with an annual hold."
+    },
+    {
+      "draft": true,
+      "experiment_id": "DRAFT-20261214-IH04-FRIDAY-INATTENTION",
+      "title": "Friday earnings inattention — Friday announcements drift 70% more because investors are distracted",
+      "owner": "Muse (idea harvest intake)",
+      "created_at": "2026-12-14",
+      "state": "DRAFT-INTAKE-NOT-MERGED",
+      "hypothesis": "Friday earnings announcements have a 15% lower immediate stock-return response and a 70% higher delayed response (drift) than other weekdays, with 8% lower announcement volume; firms also release worse news on Fridays (45% higher probability of a negative surprise).",
+      "primary_sources": [
+        "https://ideas.repec.org/a/bla/jfinan/v64y2009i2p709-749.html"
+      ],
+      "literature_intake": {
+        "source": "DellaVigna & Pollet, \"Investor Inattention and Friday Earnings Announcements,\" Journal of Finance 64 (2009), 709-749.",
+        "finding": "Harvest intake only; claim as published, not tested by us.",
+        "hypothesis_derived": "Friday earnings announcements have a 15% lower immediate stock-return response and a 70% higher delayed response (drift) than other weekdays, with 8% lower announcement volume; firms also release worse news on Fridays (45% higher probability of a negative surprise)."
+      },
+      "rule_spec_version": "IDEA_HARVEST_SPEC_v1 intake; no rule spec yet",
+      "code_pin": "NONE — no code written",
+      "dataset_pin": "NONE — no data pulled",
+      "output_pin": "research_notes/idea_harvest/HARVEST_20261214.md",
+      "dependencies": [
+        "Partial — announcement date/time is point-in-time public (EDGAR 8-K Item 2.02 timestamps). The paper's earnings-surprise measure uses analyst consensus, whose point-in-time public route is NOT established in this program; a preregistration must either establish that route or freeze a public proxy (e.g. announcement-window return sign) and state plainly that the proxy form is a weaker claim than the paper's. Demoted below the price/filing-only candidates for this reason."
+      ],
+      "next_action": "Awaiting Mike selection; if picked, next step is a preregistration with a frozen gate (separate approval).",
+      "attempted_variations": [],
+      "trial_budget": {
+        "allocated": "NONE",
+        "used": "0",
+        "unit": "no test authorized"
+      },
+      "repair_budget": {
+        "allocated_rounds": 0,
+        "used_rounds": 0
+      },
+      "baseline_design": "TBD at preregistration",
+      "costs": "TBD at preregistration (standing bar: 25 bps)",
+      "validation_split": "TBD at preregistration",
+      "acceptance_criteria": "TBD — frozen gate to be written before any run",
+      "robustness_diagnostics": [],
+      "limitations": [
+        "Friday announcements are a minority of announcements and are adversely selected (worse news), so the minimum-event rule and the surprise-sign split decide feasibility before any run.",
+        "After-hours vs trading-hours announcement timing must be frozen: a Friday-evening release is economically a Monday event."
+      ],
+      "strategy_family": "friday_announcement_inattention_drift",
+      "timeframe": "Event formation (weekday of the earnings announcement), drift measured over the post-announcement weeks (paper's delayed-response window). Event/daily lane.",
+      "mechanically_definable": "Yes for the weekday leg — announcement weekday is a dated public fact and the drift window is freezable. The surprise leg needs a frozen surprise definition (below).",
+      "pit_data": "Partial — announcement date/time is point-in-time public (EDGAR 8-K Item 2.02 timestamps). The paper's earnings-surprise measure uses analyst consensus, whose point-in-time public route is NOT established in this program; a preregistration must either establish that route or freeze a public proxy (e.g. announcement-window return sign) and state plainly that the proxy form is a weaker claim than the paper's. Demoted below the price/filing-only candidates for this reason.",
+      "dedupe_result": "PASS with adjacency flag — no registry experiment or prior harvest conditions an earnings-drift claim on announcement weekday. Family-adjacent to `post_earnings_announcement_drift` (Harvest #1) and `earnings_announcement_premium` (Harvest #4); flagged and novelty-discounted, per the spec's adjacency rule."
+    },
+    {
+      "draft": true,
+      "experiment_id": "DRAFT-20261214-IH05-POLITICAL-CONTRIBUTIONS",
+      "title": "Political contribution breadth — firms that support more candidates earn higher future returns",
+      "owner": "Muse (idea harvest intake)",
+      "created_at": "2026-12-14",
+      "state": "DRAFT-INTAKE-NOT-MERGED",
+      "hypothesis": "Firm-level measures of support for U.S. political candidates (built from ~820,000 PAC contributions by 1,930 firms, 1979-2004) are positively and significantly correlated with the cross-section of future returns — strongest for firms supporting more candidates who hold office in the firm's home state, and for support slanted to House candidates.",
+      "primary_sources": [
+        "https://ideas.repec.org/a/bla/jfinan/v65y2010i2p687-724.html"
+      ],
+      "literature_intake": {
+        "source": "Cooper, Gulen & Ovtchinnikov, \"Corporate Political Contributions and Stock Returns,\" Journal of Finance 65 (2010), 687-724.",
+        "finding": "Harvest intake only; claim as published, not tested by us.",
+        "hypothesis_derived": "Firm-level measures of support for U.S. political candidates (built from ~820,000 PAC contributions by 1,930 firms, 1979-2004) are positively and significantly correlated with the cross-section of future returns — strongest for firms supporting more candidates who hold office in the firm's home state, and for support slanted to House candidates."
+      },
+      "rule_spec_version": "IDEA_HARVEST_SPEC_v1 intake; no rule spec yet",
+      "code_pin": "NONE — no code written",
+      "dataset_pin": "NONE — no data pulled",
+      "output_pin": "research_notes/idea_harvest/HARVEST_20261214.md",
+      "dependencies": [
+        "Yes — contributions are public FEC filings, disclosed on dated reports during the window itself; formation after the window close uses only already-filed contributions. Inputs: FEC PAC contribution filings (new public route, no vendor) + a PAC-to-listed-parent mapping + daily OHLCV. The mapping is the work: PAC names do not carry tickers, so the preregistration must freeze the matching rule and report match coverage."
+      ],
+      "next_action": "Awaiting Mike selection; if picked, next step is a preregistration with a frozen gate (separate approval).",
+      "attempted_variations": [],
+      "trial_budget": {
+        "allocated": "NONE",
+        "used": "0",
+        "unit": "no test authorized"
+      },
+      "repair_budget": {
+        "allocated_rounds": 0,
+        "used_rounds": 0
+      },
+      "baseline_design": "TBD at preregistration",
+      "costs": "TBD at preregistration (standing bar: 25 bps)",
+      "validation_split": "TBD at preregistration",
+      "acceptance_criteria": "TBD — frozen gate to be written before any run",
+      "robustness_diagnostics": [],
+      "limitations": [
+        "PAC-to-parent mapping is manual-data risk: subsidiaries and renamed PACs can mis-assign contributions; match coverage and unmatched share must be reported at preregistration.",
+        "Post-2010 contribution landscape (super PACs, dark-money routes) differs from the 1979-2004 sample; a modern null or a changed mechanism is a live possibility the frozen gate would settle."
+      ],
+      "strategy_family": "political_contribution_breadth",
+      "timeframe": "Formation over a rolling multi-year contribution window (paper: candidate counts over the prior five years / two-year election cycles), forward returns over the following year. Annual-formation lane.",
+      "mechanically_definable": "Yes — the signal is a count: distinct candidates supported by the firm's PAC in the frozen window (with the paper's home-state and winning-candidate variants as frozen sub-measures). No discretion once the window, the PAC-to-firm mapping and the count definition are pinned.",
+      "pit_data": "Yes — contributions are public FEC filings, disclosed on dated reports during the window itself; formation after the window close uses only already-filed contributions. Inputs: FEC PAC contribution filings (new public route, no vendor) + a PAC-to-listed-parent mapping + daily OHLCV. The mapping is the work: PAC names do not carry tickers, so the preregistration must freeze the matching rule and report match coverage.",
+      "dedupe_result": "PASS — no registry experiment and none of Harvests #1-#9 uses political contributions, lobbying, or any government-filings data. No adjacency to any tested family."
+    },
+    {
+      "draft": true,
+      "experiment_id": "DRAFT-20261214-IH06-SAD-DAYLIGHT",
+      "title": "Daylight (SAD) cycle — index returns are depressed as days shorten in fall and recover as daylight returns",
+      "owner": "Muse (idea harvest intake)",
+      "created_at": "2026-12-14",
+      "state": "DRAFT-INTAKE-NOT-MERGED",
+      "hypothesis": "Across numerous exchanges, stock returns are significantly related to the amount of daylight through fall and winter — depressed while daylight is falling toward the winter solstice and higher as daylight returns — consistent with seasonal affective disorder raising risk aversion; the effect is larger at higher latitudes, six months out of phase in the Southern Hemisphere, and large in economic magnitude.",
+      "primary_sources": [
+        "http://ideas.repec.org/a/aea/aecrev/v93y2003i1p324-343.html"
+      ],
+      "literature_intake": {
+        "source": "Kamstra, Kramer & Levi, \"Winter Blues: A SAD Stock Market Cycle,\" American Economic Review 93 (2003), 324-343.",
+        "finding": "Harvest intake only; claim as published, not tested by us.",
+        "hypothesis_derived": "Across numerous exchanges, stock returns are significantly related to the amount of daylight through fall and winter — depressed while daylight is falling toward the winter solstice and higher as daylight returns — consistent with seasonal affective disorder raising risk aversion; the effect is larger at higher latitudes, six months out of phase in the Southern Hemisphere, and large in economic magnitude."
+      },
+      "rule_spec_version": "IDEA_HARVEST_SPEC_v1 intake; no rule spec yet",
+      "code_pin": "NONE — no code written",
+      "dataset_pin": "NONE — no data pulled",
+      "output_pin": "research_notes/idea_harvest/HARVEST_20261214.md",
+      "dependencies": [
+        "Yes, trivially — the signal is known years in advance from the calendar and latitude; there is no information-arrival problem. Inputs: calendar date + index daily OHLCV (already handled)."
+      ],
+      "next_action": "Awaiting Mike selection; if picked, next step is a preregistration with a frozen gate (separate approval).",
+      "attempted_variations": [],
+      "trial_budget": {
+        "allocated": "NONE",
+        "used": "0",
+        "unit": "no test authorized"
+      },
+      "repair_budget": {
+        "allocated_rounds": 0,
+        "used_rounds": 0
+      },
+      "baseline_design": "TBD at preregistration",
+      "costs": "TBD at preregistration (standing bar: 25 bps)",
+      "validation_split": "TBD at preregistration",
+      "acceptance_criteria": "TBD — frozen gate to be written before any run",
+      "robustness_diagnostics": [],
+      "limitations": [
+        "Index timing, not cross-section: effectively one bet at a time, so a pass/fail takes many seasonal cycles of history and is sensitive to the benchmark window chosen — the window must be frozen from the paper, not searched.",
+        "Published 2003 and widely known; post-publication decay is a first-order concern and a modern-window null is a legitimate frozen-gate outcome."
+      ],
+      "strategy_family": "daylight_sad_cycle",
+      "timeframe": "Daily formation through the fall/winter (signal = length of day / its seasonal change at the exchange's latitude), seasonal hold pattern anchored to the solstice/equinox cycle. Daily index-timing lane (SPY/QQQ).",
+      "mechanically_definable": "Yes — length of day for a fixed latitude is an astronomical calculation from the calendar date alone; the paper's SAD variable construction can be adopted verbatim and frozen. No discretion, and no data feed at all beyond the calendar.",
+      "pit_data": "Yes, trivially — the signal is known years in advance from the calendar and latitude; there is no information-arrival problem. Inputs: calendar date + index daily OHLCV (already handled).",
+      "dedupe_result": "PASS with adjacency flag — no registry experiment or prior harvest uses daylight length or any astronomical variable. Not the Halloween indicator (a fixed Nov-Apr window) and not turn-of-month; the SAD variable is continuous and latitude-dependent, with a signed prediction around the solstice that a fixed window cannot express."
+    },
+    {
+      "draft": true,
+      "experiment_id": "DRAFT-20261214-IH07-ANALYST-RECOMMENDATION-DRIFT",
+      "title": "Analyst recommendation drift — new sells keep falling for six months; new buys drift up modestly",
+      "owner": "Muse (idea harvest intake)",
+      "created_at": "2026-12-14",
+      "state": "DRAFT-INTAKE-NOT-MERGED",
+      "hypothesis": "New buy and sell recommendations from major U.S. brokerages are followed by incomplete price adjustment: post-event drift for buys is +2.4% and short-lived, but for sells it is -9.1% and extends for six months (1989-1991 sample).",
+      "primary_sources": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7294"
+      ],
+      "literature_intake": {
+        "source": "Womack, \"Do Brokerage Analysts' Recommendations Have Investment Value?\" Journal of Finance 51 (1996), 137-167 (SSRN version fetched this run).",
+        "finding": "Harvest intake only; claim as published, not tested by us.",
+        "hypothesis_derived": "New buy and sell recommendations from major U.S. brokerages are followed by incomplete price adjustment: post-event drift for buys is +2.4% and short-lived, but for sells it is -9.1% and extends for six months (1989-1991 sample)."
+      },
+      "rule_spec_version": "IDEA_HARVEST_SPEC_v1 intake; no rule spec yet",
+      "code_pin": "NONE — no code written",
+      "dataset_pin": "NONE — no data pulled",
+      "output_pin": "research_notes/idea_harvest/HARVEST_20261214.md",
+      "dependencies": [
+        "No / not established — the claim needs a timestamped, point-in-time record of recommendation changes as investors saw them. The paper's source (and the standard modern source) is a commercial recommendations database; free public sources show current ratings, not a PIT revision history with original timestamps. Fails the rubric's top-tier PIT test — shortlisted last, for the record, because the mechanism (intermediary information production, distinct from analyst forecast dispersion already harvested) is genuinely new to this program. No vendor call is authorized by listing it."
+      ],
+      "next_action": "Awaiting Mike selection; if picked, next step is a preregistration with a frozen gate (separate approval).",
+      "attempted_variations": [],
+      "trial_budget": {
+        "allocated": "NONE",
+        "used": "0",
+        "unit": "no test authorized"
+      },
+      "repair_budget": {
+        "allocated_rounds": 0,
+        "used_rounds": 0
+      },
+      "baseline_design": "TBD at preregistration",
+      "costs": "TBD at preregistration (standing bar: 25 bps)",
+      "validation_split": "TBD at preregistration",
+      "acceptance_criteria": "TBD — frozen gate to be written before any run",
+      "robustness_diagnostics": [],
+      "limitations": [
+        "PIT route is the blocker, as stated: no gate, no test, until a timestamped revision history is obtainable point-in-time.",
+        "Long-only restriction removes the paper's strongest leg (sells, -9.1%); the remaining buy leg (+2.4%, short-lived) may not clear 25 bps — an honest reason this may never be picked."
+      ],
+      "strategy_family": "analyst_recommendation_revision_drift",
+      "timeframe": "Event formation (date of a new buy/sell recommendation or revision), drift window up to 6 months for sells, ~1 month for buys. Event/daily lane.",
+      "mechanically_definable": "Yes as a rule — event = a timestamped recommendation change to buy or sell; long-only form = buy-recommendation drift only (the sell leg is the larger claim and is short-side, which this program does not run as a standalone system). The long-only form is therefore a test of the paper's weaker leg, stated plainly.",
+      "pit_data": "No / not established — the claim needs a timestamped, point-in-time record of recommendation changes as investors saw them. The paper's source (and the standard modern source) is a commercial recommendations database; free public sources show current ratings, not a PIT revision history with original timestamps. Fails the rubric's top-tier PIT test — shortlisted last, for the record, because the mechanism (intermediary information production, distinct from analyst forecast dispersion already harvested) is genuinely new to this program. No vendor call is authorized by listing it.",
+      "dedupe_result": "PASS with adjacency flag — no registry experiment or prior harvest uses recommendation revisions. Adjacent in data domain only to `analyst_forecast_dispersion`; different observable (event vs level) and different mechanism."
+    }
+  ]
+}

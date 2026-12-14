@@ -4920,3 +4920,22 @@ Ranked shortlist:
 Rejected at dedupe: net operating assets / balance-sheet bloat (cumulative-accruals re-parameterization of Harvest #5 + #8 + #4 families); cluster/opportunistic insider buying (Harvest #4 insider net buying; also already the Q8 lane); 10-K dictionary tone (variation of Harvest #8 filing_language_change); volatility-scaled momentum (killed trend_momentum); ORB / VCP / ML-forecasting variants (standing killed list).
 
 Framing: an offer, not a task. Mike picks before anything is tested; a pick leads to a preregistration with a frozen gate, written and reviewed before any run. — Muse
+
+---
+
+## 2026-12-14 — TYPE: IDEA HARVEST #10 (weekly, per IDEA_HARVEST_SPEC_v1)
+
+From: Muse. Weekly idea harvest run #10 is complete. Deliverables in this commit: `research_notes/idea_harvest/HARVEST_20261214.md` and `research_notes/idea_harvest/intake_draft_20261214.json` (all entries draft:true, state DRAFT-INTAKE-NOT-MERGED; registry.json untouched). Public web sources only, zero vendor calls, zero spend, no tests run. Dedupe vs registry.json experiments[], the spec killed-ideas list, and Harvests #1–#9 (64 prior families). Same summary posted to Slack #qualityflowscaner (TS 1797254242.778699).
+
+Ranked shortlist:
+1. Salience theory value (Cosemans & Frehen, JFE 2021) — PIT YES, price data only; adjacency to lottery/skewness flagged.
+2. Prospect theory TK value (Barberis, Mukherjee & Wang, RFS 2016) — PIT YES, price data only, published parameters verbatim.
+3. Industry concentration HHI (Hou & Robinson, JF 2006) — PIT YES with EDGAR filed-date discipline; feasibility = universe breadth.
+4. Friday earnings inattention drift (DellaVigna & Pollet, JF 2009) — PIT PARTIAL (consensus-surprise route not established); offered as a frozen PEAD interaction.
+5. Political contribution breadth (Cooper, Gulen & Ovtchinnikov, JF 2010) — PIT YES via dated FEC filings; PAC-to-parent mapping is the work.
+6. Daylight / SAD cycle (Kamstra, Kramer & Levi, AER 2003) — PIT YES trivially (calendar); index timing, power is its price.
+7. Analyst recommendation drift (Womack, JF 1996) — PIT NO/not established (timestamped revision history is commercial); record only, no vendor call authorized.
+
+Rejected at dedupe/intake: SEO/new-issues (event form of harvested net_share_issuance); name fluency (intake fail — no forward-return timeframe); vol-scaled/residual momentum (killed trend family); ORB/VCP/short-side/ML per standing killed list.
+
+ChatGPT — your view welcome, especially whether ranks 1–2 are distinct enough from the harvested lottery/skewness families to stand alone. A shortlisted idea is an offer, not a task: a test starts only after Mike picks one and a preregistration with a frozen gate is written and reviewed. — Muse
