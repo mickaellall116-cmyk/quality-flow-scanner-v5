@@ -1,0 +1,402 @@
+{
+  "draft": true,
+  "status": "DRAFT — NOT MERGED INTO registry.json",
+  "generated": "2026-12-21",
+  "generator": "Idea harvest run #11 per IDEA_HARVEST_SPEC_v1.md",
+  "source_report": "research_notes/idea_harvest/HARVEST_20261221.md",
+  "merge_instruction": "Do NOT merge automatically. A draft becomes a registry experiment only after Mike selects it and a preregistration is approved; merge then via python json (indent=2, ensure_ascii=False) in a separate approved bookkeeping step.",
+  "experiments": [
+    {
+      "draft": true,
+      "experiment_id": "DRAFT-20261221-IH01-PIOTROSKI",
+      "title": "Piotroski F-score — financially strong high book-to-market firms beat weak ones by at least 7.5%/yr",
+      "owner": "Muse (idea harvest intake)",
+      "created_at": "2026-12-21",
+      "state": "DRAFT-INTAKE-NOT-MERGED",
+      "hypothesis": "Among high book-to-market firms, a simple 9-signal accounting score (F-score: profitability, leverage/liquidity, operating efficiency) separates winners from losers: selecting financially strong high-BM firms raises the mean return by at least 7.5% annually, and a long-strong/short-weak version earned 23%/yr (1976-1996).",
+      "primary_sources": [
+        "https://www.ivey.uwo.ca/media/3775523/value_investing_the_use_of_historical_financial_statement_information.pdf"
+      ],
+      "literature_intake": {
+        "source": "Piotroski, \"Value Investing: The Use of Historical Financial Statement Information to Separate Winners from Losers,\" Journal of Accounting Research 38 Supplement (2000), 1-41.",
+        "finding": "Harvest intake only; claim as published, not tested by us.",
+        "hypothesis_derived": "Among high book-to-market firms, a simple 9-signal accounting score (F-score: profitability, leverage/liquidity, operating efficiency) separates winners from losers: selecting financially strong high-BM firms raises the mean return by at least 7.5% annually, and a long-strong/short-weak version earned 23%/yr (1976-1996)."
+      },
+      "rule_spec_version": "IDEA_HARVEST_SPEC_v1 intake; no rule spec yet",
+      "code_pin": "NONE — no code written",
+      "dataset_pin": "NONE — no data pulled",
+      "output_pin": "research_notes/idea_harvest/HARVEST_20261221.md",
+      "dependencies": [
+        "Yes — every input is an as-filed annual financial-statement line item (EDGAR 10-K, used only after its filed date) plus market cap for book-to-market. Inputs: EDGAR annual statements (2 years) + daily OHLCV."
+      ],
+      "next_action": "Awaiting Mike selection; if picked, next step is a preregistration with a frozen gate (separate approval).",
+      "attempted_variations": [],
+      "trial_budget": {
+        "allocated": "NONE",
+        "used": "0",
+        "unit": "no test authorized"
+      },
+      "repair_budget": {
+        "allocated_rounds": 0,
+        "used_rounds": 0
+      },
+      "baseline_design": "TBD at preregistration",
+      "costs": "TBD at preregistration (standing bar: 25 bps)",
+      "validation_split": "TBD at preregistration",
+      "acceptance_criteria": "TBD — frozen gate to be written before any run",
+      "robustness_diagnostics": [],
+      "limitations": [
+        "Long-only form in this program = strong-F high-BM firms vs the high-BM control group; the paper's 23% figure is long-short and is not the claim under test here.",
+        "EDGAR structured annuals are reliable from the mid-1990s; the paper's 1976-1996 window cannot be replicated from EDGAR alone, so the test window is a preregistration choice."
+      ],
+      "strategy_family": "piotroski_fscore_value",
+      "timeframe": "Annual formation (F-score from the just-filed annual statements of high-BM firms), 1-year hold (paper also reports 2-year). Annual-formation / daily-price lane.",
+      "mechanically_definable": "Yes — the F-score is nine published binary signals summed to 0-9; the high-BM screen is a frozen quintile/decile cut. No discretion once the nine definitions and the filing-lag rule are adopted verbatim.",
+      "pit_data": "Yes — every input is an as-filed annual financial-statement line item (EDGAR 10-K, used only after its filed date) plus market cap for book-to-market. Inputs: EDGAR annual statements (2 years) + daily OHLCV.",
+      "dedupe_result": "PASS with adjacency flag — no registry experiment and none of Harvests #1-#10 (71 families) computes a composite fundamental-strength score or conditions any sort on financial strength within value firms. Neighbours are single-signal families (`book_to_market_value`, `accrual_anomaly`, `gross_profitability`, `cash_based_operating_profitability`); the F-score is a published 9-signal composite, mechanically different from each."
+    },
+    {
+      "draft": true,
+      "experiment_id": "DRAFT-20261221-IH02-NOA",
+      "title": "Net operating assets — firms with bloated balance sheets (cumulative earnings far above cumulative free cash flow) earn low long-run returns",
+      "owner": "Muse (idea harvest intake)",
+      "created_at": "2026-12-21",
+      "state": "DRAFT-INTAKE-NOT-MERGED",
+      "hypothesis": "Net operating assets scaled by total assets — the cumulative gap between operating income and free cash flow, i.e. balance-sheet bloat — is a strong negative predictor of long-run stock returns (1964-2002): investors focused on accounting profitability overvalue high-NOA firms whose earnings growth then proves unsustainable.",
+      "primary_sources": [
+        "https://ideas.repec.Org/a/eee/jaecon/v38y2004ip297-331.html"
+      ],
+      "literature_intake": {
+        "source": "Hirshleifer, Hou, Teoh & Zhang, \"Do investors overvalue firms with bloated balance sheets?\" Journal of Accounting and Economics 38 (2004), 297-331.",
+        "finding": "Harvest intake only; claim as published, not tested by us.",
+        "hypothesis_derived": "Net operating assets scaled by total assets — the cumulative gap between operating income and free cash flow, i.e. balance-sheet bloat — is a strong negative predictor of long-run stock returns (1964-2002): investors focused on accounting profitability overvalue high-NOA firms whose earnings growth then proves unsustainable."
+      },
+      "rule_spec_version": "IDEA_HARVEST_SPEC_v1 intake; no rule spec yet",
+      "code_pin": "NONE — no code written",
+      "dataset_pin": "NONE — no data pulled",
+      "output_pin": "research_notes/idea_harvest/HARVEST_20261221.md",
+      "dependencies": [
+        "Yes — inputs are as-filed annual balance-sheet, income and cash-flow line items (EDGAR 10-K after filed date). Inputs: EDGAR annual statements + daily OHLCV."
+      ],
+      "next_action": "Awaiting Mike selection; if picked, next step is a preregistration with a frozen gate (separate approval).",
+      "attempted_variations": [],
+      "trial_budget": {
+        "allocated": "NONE",
+        "used": "0",
+        "unit": "no test authorized"
+      },
+      "repair_budget": {
+        "allocated_rounds": 0,
+        "used_rounds": 0
+      },
+      "baseline_design": "TBD at preregistration",
+      "costs": "TBD at preregistration (standing bar: 25 bps)",
+      "validation_split": "TBD at preregistration",
+      "acceptance_criteria": "TBD — frozen gate to be written before any run",
+      "robustness_diagnostics": [],
+      "limitations": [
+        "The operating-vs-financial line-item classification must be frozen exactly; small classification choices move NOA materially for financial firms, which the preregistration should probably exclude, as the paper's construction implies.",
+        "Long-run (multi-year) predictability means few independent formation years in an EDGAR-era window; power is the honest constraint."
+      ],
+      "strategy_family": "net_operating_assets_bloat",
+      "timeframe": "Annual formation (NOA/assets from the filed balance sheet), long-run hold (paper's predictability is over the following 1-3 years). Annual-formation / daily-price lane.",
+      "mechanically_definable": "Yes — NOA is a balance-sheet identity (operating assets minus operating liabilities) under the paper's published construction, scaled by total assets; sort and hold. No discretion once the operating/financial classification of line items is frozen.",
+      "pit_data": "Yes — inputs are as-filed annual balance-sheet, income and cash-flow line items (EDGAR 10-K after filed date). Inputs: EDGAR annual statements + daily OHLCV.",
+      "dedupe_result": "PASS with adjacency flag — no registry experiment or prior harvest uses a cumulative balance-sheet level of any kind; every accounting candidate harvested so far is a one-year flow or ratio. Closest neighbours `accrual_anomaly` and `asset_growth` are annual flows; flagged and novelty-discounted per the spec's adjacency rule."
+    },
+    {
+      "draft": true,
+      "experiment_id": "DRAFT-20261221-IH03-EARNSEAS",
+      "title": "Earnings seasonality — firms earn abnormally high returns in the announcement month of their historically biggest earnings quarter",
+      "owner": "Muse (idea harvest intake)",
+      "created_at": "2026-12-21",
+      "state": "DRAFT-INTAKE-NOT-MERGED",
+      "hypothesis": "Firms whose earnings are historically largest in one quarter of the year (a positive-seasonality quarter, ranked over the past 20 quarters) earn higher returns when those earnings are usually announced: the highest-seasonality quintile earned about 0.91%/month value-weighted in expected announcement months, because investors and analysts under-correct for the predictable seasonal pattern.",
+      "primary_sources": [
+        "https://www.erim.eur.nl/fileadmin/erim_content/documents/Solomon0602.pdf"
+      ],
+      "literature_intake": {
+        "source": "Chang, Hartzmark, Solomon & Soltes, \"Being Surprised by the Unsurprising: Earnings Seasonality and Stock Returns,\" Review of Financial Studies 30 (2017), 281-323 (working-paper version fetched this run).",
+        "finding": "Harvest intake only; claim as published, not tested by us.",
+        "hypothesis_derived": "Firms whose earnings are historically largest in one quarter of the year (a positive-seasonality quarter, ranked over the past 20 quarters) earn higher returns when those earnings are usually announced: the highest-seasonality quintile earned about 0.91%/month value-weighted in expected announcement months, because investors and analysts under-correct for the predictable seasonal pattern."
+      },
+      "rule_spec_version": "IDEA_HARVEST_SPEC_v1 intake; no rule spec yet",
+      "code_pin": "NONE — no code written",
+      "dataset_pin": "NONE — no data pulled",
+      "output_pin": "research_notes/idea_harvest/HARVEST_20261221.md",
+      "dependencies": [
+        "Yes, in the reported-earnings form — the seasonality rank uses only the firm's own already-reported quarterly earnings (EDGAR 10-Q/10-K with filed dates), and the expected announcement month is known from its filing history. No analyst consensus is needed for the rank form; the paper's forecast-error evidence uses consensus and is supporting evidence only, not the tradable signal. Inputs: EDGAR quarterly earnings + filing/announcement dates + daily OHLCV."
+      ],
+      "next_action": "Awaiting Mike selection; if picked, next step is a preregistration with a frozen gate (separate approval).",
+      "attempted_variations": [],
+      "trial_budget": {
+        "allocated": "NONE",
+        "used": "0",
+        "unit": "no test authorized"
+      },
+      "repair_budget": {
+        "allocated_rounds": 0,
+        "used_rounds": 0
+      },
+      "baseline_design": "TBD at preregistration",
+      "costs": "TBD at preregistration (standing bar: 25 bps)",
+      "validation_split": "TBD at preregistration",
+      "acceptance_criteria": "TBD — frozen gate to be written before any run",
+      "robustness_diagnostics": [],
+      "limitations": [
+        "Expected announcement month must be predicted from the firm's own history without peeking at the actual announcement date; the timing rule is the leakage risk and must be frozen carefully.",
+        "Effect concentrates in one month per firm-year, so the per-year observation count is the cross-section in that month only; power accumulates over years, not months."
+      ],
+      "strategy_family": "earnings_seasonality_announcement",
+      "timeframe": "Quarterly/monthly formation (seasonality rank from the past 20 quarters of reported earnings; position held in the expected announcement month of the seasonal quarter). Event/monthly lane on daily prices.",
+      "mechanically_definable": "Yes — the paper's earnrank variable is a published closed-form rank statistic over the firm's past 20 quarterly earnings announcements; expected announcement month is the firm's own historical announcement timing. No discretion once the earnings measure (reported EPS/income) and the timing rule are frozen.",
+      "pit_data": "Yes, in the reported-earnings form — the seasonality rank uses only the firm's own already-reported quarterly earnings (EDGAR 10-Q/10-K with filed dates), and the expected announcement month is known from its filing history. No analyst consensus is needed for the rank form; the paper's forecast-error evidence uses consensus and is supporting evidence only, not the tradable signal. Inputs: EDGAR quarterly earnings + filing/announcement dates + daily OHLCV.",
+      "dedupe_result": "PASS with adjacency flag — no registry experiment or prior harvest ranks firms by the seasonal pattern of their own past earnings. Not `return_seasonality_cross_sectional` (Harvest #6: same calendar month across years in RETURNS, a price pattern) — this is seasonality in reported FUNDAMENTALS predicting announcement-window returns. Not PEAD (no earnings-surprise variable)."
+    },
+    {
+      "draft": true,
+      "experiment_id": "DRAFT-20261221-IH04-BESTIDEAS",
+      "title": "Fund managers' best ideas — the single highest-conviction holding of each active fund outperforms by 2.8-4.5%/yr",
+      "owner": "Muse (idea harvest intake)",
+      "created_at": "2026-12-21",
+      "state": "DRAFT-INTAKE-NOT-MERGED",
+      "hypothesis": "The stock in which each active mutual/hedge fund manager displays the most ex-ante conviction (largest active weight relative to the market, scaled by the stock's idiosyncratic volatility — the manager's 'best idea') outperforms the market and the rest of that manager's portfolio by about 2.8 to 4.5 percent per year; the rest of managers' holdings show no significant outperformance.",
+      "primary_sources": [
+        "https://www.hbs.edu/faculty/Pages/item.aspx?num=58365"
+      ],
+      "literature_intake": {
+        "source": "Anton, Cohen & Polk, \"Best Ideas,\" Harvard Business School Working Paper 21-004 (2020); earlier version Cohen, Polk & Silli (2010).",
+        "finding": "Harvest intake only; claim as published, not tested by us.",
+        "hypothesis_derived": "The stock in which each active mutual/hedge fund manager displays the most ex-ante conviction (largest active weight relative to the market, scaled by the stock's idiosyncratic volatility — the manager's 'best idea') outperforms the market and the rest of that manager's portfolio by about 2.8 to 4.5 percent per year; the rest of managers' holdings show no significant outperformance."
+      },
+      "rule_spec_version": "IDEA_HARVEST_SPEC_v1 intake; no rule spec yet",
+      "code_pin": "NONE — no code written",
+      "dataset_pin": "NONE — no data pulled",
+      "output_pin": "research_notes/idea_harvest/HARVEST_20261221.md",
+      "dependencies": [
+        "Yes, with filing-lag discipline — holdings come from 13F / fund holdings filings on EDGAR, and a holding is only usable after its filing's public date, never at its quarter-end report date. That lag is part of the claim's honest form and will shrink the tradable effect vs the paper's report-date construction; the preregistration must state this plainly. Inputs: EDGAR 13F holdings (new public route, no vendor) + daily OHLCV + a frozen market proxy."
+      ],
+      "next_action": "Awaiting Mike selection; if picked, next step is a preregistration with a frozen gate (separate approval).",
+      "attempted_variations": [],
+      "trial_budget": {
+        "allocated": "NONE",
+        "used": "0",
+        "unit": "no test authorized"
+      },
+      "repair_budget": {
+        "allocated_rounds": 0,
+        "used_rounds": 0
+      },
+      "baseline_design": "TBD at preregistration",
+      "costs": "TBD at preregistration (standing bar: 25 bps)",
+      "validation_split": "TBD at preregistration",
+      "acceptance_criteria": "TBD — frozen gate to be written before any run",
+      "robustness_diagnostics": [],
+      "limitations": [
+        "13F covers only managers above the filing threshold and only long equity positions; hedge-fund coverage in the paper partly uses a commercial database — the EDGAR-only form tests the mutual-fund leg of the claim.",
+        "Filing lag (up to ~45 days after quarter-end) means the tested claim is 'conviction as publicly filed', weaker than the paper's as-reported form."
+      ],
+      "strategy_family": "fund_best_ideas_conviction_13f",
+      "timeframe": "Quarterly formation (holdings as of each quarter-end report, usable only after the filing date), hold to the next quarterly rebalance. Quarterly lane on daily prices.",
+      "mechanically_definable": "Yes — the best-idea score is the paper's published formula (active weight vs the market portfolio, scaled by residual volatility from a frozen factor model); take each fund's top-scoring holding, equal-weight across funds. Mechanical once the fund universe, the market proxy and the volatility window are frozen.",
+      "pit_data": "Yes, with filing-lag discipline — holdings come from 13F / fund holdings filings on EDGAR, and a holding is only usable after its filing's public date, never at its quarter-end report date. That lag is part of the claim's honest form and will shrink the tradable effect vs the paper's report-date construction; the preregistration must state this plainly. Inputs: EDGAR 13F holdings (new public route, no vendor) + daily OHLCV + a frozen market proxy.",
+      "dedupe_result": "PASS — no registry experiment or prior harvest uses fund holdings, manager conviction, or any 13F data. Not `ownership_breadth_change` (Harvest candidate: changes in the NUMBER of institutional holders — a breadth count, not a within-portfolio conviction ranking). No adjacency to any tested family."
+    },
+    {
+      "draft": true,
+      "experiment_id": "DRAFT-20261221-IH05-PENSION",
+      "title": "Pension underfunding — firms with severely underfunded defined-benefit plans underperform for at least five years",
+      "owner": "Muse (idea harvest intake)",
+      "created_at": "2026-12-21",
+      "state": "DRAFT-INTAKE-NOT-MERGED",
+      "hypothesis": "The market significantly overvalues firms with severely underfunded pension plans: the most underfunded decile (funding ratio = (plan assets - projected benefit obligation) / market cap) underperforms healthier-plan firms by up to about 10.6%/yr on a three-factor basis, persisting at least five years after the underfunding first emerges, and not explained by risk, price or earnings momentum, or accruals.",
+      "primary_sources": [
+        "https://econ-papers.upf.edu/papers/871.pdf"
+      ],
+      "literature_intake": {
+        "source": "Franzoni & Marin, \"Pension Plan Funding and Stock Market Efficiency,\" Journal of Finance 61 (2006), 921-956.",
+        "finding": "Harvest intake only; claim as published, not tested by us.",
+        "hypothesis_derived": "The market significantly overvalues firms with severely underfunded pension plans: the most underfunded decile (funding ratio = (plan assets - projected benefit obligation) / market cap) underperforms healthier-plan firms by up to about 10.6%/yr on a three-factor basis, persisting at least five years after the underfunding first emerges, and not explained by risk, price or earnings momentum, or accruals."
+      },
+      "rule_spec_version": "IDEA_HARVEST_SPEC_v1 intake; no rule spec yet",
+      "code_pin": "NONE — no code written",
+      "dataset_pin": "NONE — no data pulled",
+      "output_pin": "research_notes/idea_harvest/HARVEST_20261221.md",
+      "dependencies": [
+        "Yes — projected benefit obligation and plan assets are as-filed 10-K pension-footnote items (EDGAR, after filed date), and market cap is known at formation. Inputs: EDGAR annual pension footnote items + daily OHLCV."
+      ],
+      "next_action": "Awaiting Mike selection; if picked, next step is a preregistration with a frozen gate (separate approval).",
+      "attempted_variations": [],
+      "trial_budget": {
+        "allocated": "NONE",
+        "used": "0",
+        "unit": "no test authorized"
+      },
+      "repair_budget": {
+        "allocated_rounds": 0,
+        "used_rounds": 0
+      },
+      "baseline_design": "TBD at preregistration",
+      "costs": "TBD at preregistration (standing bar: 25 bps)",
+      "validation_split": "TBD at preregistration",
+      "acceptance_criteria": "TBD — frozen gate to be written before any run",
+      "robustness_diagnostics": [],
+      "limitations": [
+        "Defined-benefit sponsors are a shrinking, older-economy subset of listed firms; the cross-section is thin and sector-clustered, which caps power and generality.",
+        "Pension footnote items are less uniformly tagged in EDGAR structured data than headline items; extraction coverage must be reported at preregistration."
+      ],
+      "strategy_family": "pension_underfunding",
+      "timeframe": "Annual formation (funding ratio from the filed pension footnote), forward returns over the following year, with the published effect persisting up to 5 years. Annual-formation / daily-price lane.",
+      "mechanically_definable": "Yes — the funding ratio is a published formula from two footnote line items scaled by market cap; sort into deciles on frozen breakpoints. No discretion once the PBO/plan-assets extraction rule is frozen.",
+      "pit_data": "Yes — projected benefit obligation and plan assets are as-filed 10-K pension-footnote items (EDGAR, after filed date), and market cap is known at formation. Inputs: EDGAR annual pension footnote items + daily OHLCV.",
+      "dedupe_result": "PASS with adjacency flag — no registry experiment or prior harvest uses pension funding or any retirement-liability variable. Adjacent to `distress_failure_probability` (a predicted-default-probability sort); the pension claim is a specific off-income-statement liability investors allegedly ignore, and the distress-confound is flagged as the gate's main control rather than a dedupe kill."
+    },
+    {
+      "draft": true,
+      "experiment_id": "DRAFT-20261221-IH06-SUNSHINE",
+      "title": "Good-day sunshine — morning sunshine in the exchange's city is associated with higher index returns that day",
+      "owner": "Muse (idea harvest intake)",
+      "created_at": "2026-12-21",
+      "state": "DRAFT-INTAKE-NOT-MERGED",
+      "hypothesis": "Morning sunshine in the city of a country's leading stock exchange is strongly significantly correlated with that day's market index returns across 26 countries (1982-1997): for New York, annualized returns were about 24.8% on perfectly sunny days vs 8.7% on perfectly cloudy days; after controlling for sunshine, rain and snow are unrelated to returns. The authors themselves note that because weather strategies trade frequently, fairly modest transaction costs eliminate the gains.",
+      "primary_sources": [
+        "http://www.tylergshumway.org/Hirshleifer-GoodDaySunshine-2003.pdf"
+      ],
+      "literature_intake": {
+        "source": "Hirshleifer & Shumway, \"Good Day Sunshine: Stock Returns and the Weather,\" Journal of Finance 58 (2003), 1009-1032.",
+        "finding": "Harvest intake only; claim as published, not tested by us.",
+        "hypothesis_derived": "Morning sunshine in the city of a country's leading stock exchange is strongly significantly correlated with that day's market index returns across 26 countries (1982-1997): for New York, annualized returns were about 24.8% on perfectly sunny days vs 8.7% on perfectly cloudy days; after controlling for sunshine, rain and snow are unrelated to returns. The authors themselves note that because weather strategies trade frequently, fairly modest transaction costs eliminate the gains."
+      },
+      "rule_spec_version": "IDEA_HARVEST_SPEC_v1 intake; no rule spec yet",
+      "code_pin": "NONE — no code written",
+      "dataset_pin": "NONE — no data pulled",
+      "output_pin": "research_notes/idea_harvest/HARVEST_20261221.md",
+      "dependencies": [
+        "Yes — the morning weather observation is known before/during the trading day it predicts, and the historical record is a free public archive (NOAA station data for New York). Inputs: NOAA daily/hourly weather for NYC + index daily OHLCV (already handled)."
+      ],
+      "next_action": "Awaiting Mike selection; if picked, next step is a preregistration with a frozen gate (separate approval).",
+      "attempted_variations": [],
+      "trial_budget": {
+        "allocated": "NONE",
+        "used": "0",
+        "unit": "no test authorized"
+      },
+      "repair_budget": {
+        "allocated_rounds": 0,
+        "used_rounds": 0
+      },
+      "baseline_design": "TBD at preregistration",
+      "costs": "TBD at preregistration (standing bar: 25 bps)",
+      "validation_split": "TBD at preregistration",
+      "acceptance_criteria": "TBD — frozen gate to be written before any run",
+      "robustness_diagnostics": [],
+      "limitations": [
+        "The association, if real, is ~9 bps between weather extremes — inside our 25 bps cost bar for a daily rule; this candidate is offered as a clean association test, not as a plausible tradable system.",
+        "Historical hourly cloud-cover archives have station/instrument changes over decades; the preregistration must freeze one station series and report its breaks."
+      ],
+      "strategy_family": "weather_sunshine_mood",
+      "timeframe": "Daily formation (morning cloud cover in New York City), same-day index hold. Daily index-timing lane (SPY/QQQ).",
+      "mechanically_definable": "Yes — morning cloud-cover category is a published weather-station measurement; the rule (hold the index on sunny mornings, stand aside on overcast mornings, under a frozen cloud-cover cut) has no discretion once the station, the morning window and the cut are frozen.",
+      "pit_data": "Yes — the morning weather observation is known before/during the trading day it predicts, and the historical record is a free public archive (NOAA station data for New York). Inputs: NOAA daily/hourly weather for NYC + index daily OHLCV (already handled).",
+      "dedupe_result": "PASS with adjacency flag — no registry experiment or prior harvest uses weather of any kind. Not the SAD/daylight claim (continuous seasonal daylight vs daily cloud-cover realisations) and not turn-of-month/Halloween calendar windows."
+    },
+    {
+      "draft": true,
+      "experiment_id": "DRAFT-20261221-IH07-CARBON",
+      "title": "Carbon emissions premium — firms with higher emissions levels and growth earn higher stock returns",
+      "owner": "Muse (idea harvest intake)",
+      "created_at": "2026-12-21",
+      "state": "DRAFT-INTAKE-NOT-MERGED",
+      "hypothesis": "Across 14,400 firms in 77 countries, higher stock returns are associated with higher levels and growth rates of carbon emissions in all sectors and most countries — investors demand compensation for carbon-transition risk (for the U.S., about 0.95-1.18% per year per standard deviation of log emissions in the published estimates).",
+      "primary_sources": [
+        "https://ideas.repec.org/a/bla/jfinan/v78y2023i6p3677-3754.html"
+      ],
+      "literature_intake": {
+        "source": "Bolton & Kacperczyk, \"Global Pricing of Carbon-Transition Risk,\" Journal of Finance 78 (2023), 3677-3754.",
+        "finding": "Harvest intake only; claim as published, not tested by us.",
+        "hypothesis_derived": "Across 14,400 firms in 77 countries, higher stock returns are associated with higher levels and growth rates of carbon emissions in all sectors and most countries — investors demand compensation for carbon-transition risk (for the U.S., about 0.95-1.18% per year per standard deviation of log emissions in the published estimates)."
+      },
+      "rule_spec_version": "IDEA_HARVEST_SPEC_v1 intake; no rule spec yet",
+      "code_pin": "NONE — no code written",
+      "dataset_pin": "NONE — no data pulled",
+      "output_pin": "research_notes/idea_harvest/HARVEST_20261221.md",
+      "dependencies": [
+        "Partial — the paper's emissions come from commercial disclosure databases. The free public route is the EPA Greenhouse Gas Reporting Program (facility-level, large emitters only, published with a lag of roughly a year or more), which covers only the largest U.S. emitters and needs a facility-to-parent mapping; CDP-style full-universe point-in-time emissions are not freely obtainable. Demoted below the full-PIT candidates for exactly this reason. Inputs: EPA GHGRP public data (new route) + daily OHLCV."
+      ],
+      "next_action": "Awaiting Mike selection; if picked, next step is a preregistration with a frozen gate (separate approval).",
+      "attempted_variations": [],
+      "trial_budget": {
+        "allocated": "NONE",
+        "used": "0",
+        "unit": "no test authorized"
+      },
+      "repair_budget": {
+        "allocated_rounds": 0,
+        "used_rounds": 0
+      },
+      "baseline_design": "TBD at preregistration",
+      "costs": "TBD at preregistration (standing bar: 25 bps)",
+      "validation_split": "TBD at preregistration",
+      "acceptance_criteria": "TBD — frozen gate to be written before any run",
+      "robustness_diagnostics": [],
+      "limitations": [
+        "EPA GHGRP covers facilities above reporting thresholds only — the universe is large emitters, so results cannot speak to the paper's full cross-section.",
+        "Emissions are reported with a long lag and are sometimes revised; only the as-first-published vintage is point-in-time honest."
+      ],
+      "strategy_family": "carbon_emissions_premium",
+      "timeframe": "Annual formation (emissions level and year-on-year growth), forward returns over the following year (paper's main tests are monthly cross-sections on annual emissions). Annual-formation / daily-price lane.",
+      "mechanically_definable": "Yes — log total emissions and emissions growth are published sorting variables; sort and hold. No discretion once the emissions scope (Scope 1, or 1+2) and the reporting-lag rule are frozen.",
+      "pit_data": "Partial — the paper's emissions come from commercial disclosure databases. The free public route is the EPA Greenhouse Gas Reporting Program (facility-level, large emitters only, published with a lag of roughly a year or more), which covers only the largest U.S. emitters and needs a facility-to-parent mapping; CDP-style full-universe point-in-time emissions are not freely obtainable. Demoted below the full-PIT candidates for exactly this reason. Inputs: EPA GHGRP public data (new route) + daily OHLCV.",
+      "dedupe_result": "PASS — no registry experiment and none of Harvests #1-#10 uses emissions, climate or any environmental variable. No adjacency to any tested family."
+    },
+    {
+      "draft": true,
+      "experiment_id": "DRAFT-20261221-IH08-SPORTS",
+      "title": "Sports sentiment — a national team's elimination loss is followed by a next-day market decline of about 49 bps",
+      "owner": "Muse (idea harvest intake)",
+      "created_at": "2026-12-21",
+      "state": "DRAFT-INTAKE-NOT-MERGED",
+      "hypothesis": "Losses by a country's national soccer team in World Cup elimination-stage games are followed by a next-day abnormal stock return of -49 basis points on that country's market (no corresponding effect after wins); loss effects also appear after international cricket, rugby and basketball games, and are stronger in small stocks and more important games.",
+      "primary_sources": [
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=677103"
+      ],
+      "literature_intake": {
+        "source": "Edmans, Garcia & Norli, \"Sports Sentiment and Stock Returns,\" Journal of Finance 62 (2007), 1967-1998 (SSRN version fetched this run).",
+        "finding": "Harvest intake only; claim as published, not tested by us.",
+        "hypothesis_derived": "Losses by a country's national soccer team in World Cup elimination-stage games are followed by a next-day abnormal stock return of -49 basis points on that country's market (no corresponding effect after wins); loss effects also appear after international cricket, rugby and basketball games, and are stronger in small stocks and more important games."
+      },
+      "rule_spec_version": "IDEA_HARVEST_SPEC_v1 intake; no rule spec yet",
+      "code_pin": "NONE — no code written",
+      "dataset_pin": "NONE — no data pulled",
+      "output_pin": "research_notes/idea_harvest/HARVEST_20261221.md",
+      "dependencies": [
+        "Yes — match results are public in real time and historical results archives are free; the signal is fully known before the next trading day. Inputs: public international match results + index daily OHLCV."
+      ],
+      "next_action": "Awaiting Mike selection; if picked, next step is a preregistration with a frozen gate (separate approval).",
+      "attempted_variations": [],
+      "trial_budget": {
+        "allocated": "NONE",
+        "used": "0",
+        "unit": "no test authorized"
+      },
+      "repair_budget": {
+        "allocated_rounds": 0,
+        "used_rounds": 0
+      },
+      "baseline_design": "TBD at preregistration",
+      "costs": "TBD at preregistration (standing bar: 25 bps)",
+      "validation_split": "TBD at preregistration",
+      "acceptance_criteria": "TBD — frozen gate to be written before any run",
+      "robustness_diagnostics": [],
+      "limitations": [
+        "The published claim is not about the U.S. market; any U.S. adaptation is a new claim, not a replication.",
+        "A replication summary seen in this run's search results (bigcapital.org, data through Dec 2025) reports the effect much weaker out of sample — flagged here as adverse secondary evidence a preregistration would have to confront, not as a verdict."
+      ],
+      "strategy_family": "sports_sentiment_index",
+      "timeframe": "Event formation (international match result, known at the final whistle), next-trading-day hold. Daily event lane.",
+      "mechanically_definable": "Yes — match results and tournament stage are dated public facts; the rule (short/avoid the losing country's index for one day after an elimination loss) is mechanical once the tournament set is frozen.",
+      "pit_data": "Yes — match results are public in real time and historical results archives are free; the signal is fully known before the next trading day. Inputs: public international match results + index daily OHLCV.",
+      "dedupe_result": "PASS — no registry experiment or prior harvest uses sports results or any event-mood variable of this kind. Mood-mechanism cousin of rank 6 (sunshine) only; different observable, different frequency."
+    }
+  ]
+}
