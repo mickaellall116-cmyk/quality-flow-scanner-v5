@@ -2,7 +2,7 @@
   "scanner": "Quality Flow Scanner V5.3",
   "scanner_version": "5.3",
   "rule_version": "2026-09-14-v3",
-  "generated_at": "2026-12-23T07:53:00.798281+00:00",
+  "generated_at": "2026-12-23T15:17:49.184851+00:00",
   "interval": "4h",
   "period": "180d",
   "signal_bar_close_at": "2026-12-22T16:00:00-05:00",
@@ -13,7 +13,7 @@
     "score": 30,
     "gate": "BLOCK",
     "qqq_session_return_pct": -1.302,
-    "spy_session_return_pct": -0.391,
+    "spy_session_return_pct": -0.392,
     "signal_bar_close_at": "2026-12-22T16:00:00-05:00"
   },
   "count": 0,
