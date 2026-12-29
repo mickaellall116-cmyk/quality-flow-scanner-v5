@@ -2,7 +2,7 @@
   "scanner": "Quality Flow Scanner V5.3",
   "scanner_version": "5.3",
   "rule_version": "2026-09-14-v3",
-  "generated_at": "2026-12-29T08:31:00.641022+00:00",
+  "generated_at": "2026-12-29T16:43:43.219534+00:00",
   "interval": "4h",
   "period": "180d",
   "signal_bar_close_at": "2026-12-28T16:00:00-05:00",
