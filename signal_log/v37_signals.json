@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:08:33+00:00",
+  "updated_at": "2026-12-29T21:02:57+00:00",
   "timeframe": "4H",
   "source": "v37-watchlist-watcher",
   "watchlist": [
@@ -18,8 +18,36 @@
     "HOOD",
     "AMD"
   ],
-  "event_count": 78,
+  "event_count": 80,
   "events": [
+    {
+      "detected_at": "2026-12-29T21:02:48+00:00",
+      "signal_bar_close": "2026-12-29T16:00:00-05:00",
+      "symbol": "PLTR",
+      "timeframe": "4H",
+      "entry_px": 208.51,
+      "stop_px": 202.16,
+      "tp1_px": 216.98,
+      "score": 4,
+      "adx": 33.5,
+      "entry_yes": true,
+      "entry_why": "Yes \u2014 uptrend, price holding at an orderly pullback \u2014 price eased back toward support while momentum stayed intact.",
+      "source": "watchlist"
+    },
+    {
+      "detected_at": "2026-12-29T21:02:53+00:00",
+      "signal_bar_close": "2026-12-29T16:00:00-05:00",
+      "symbol": "SPCX",
+      "timeframe": "4H",
+      "entry_px": 154.51,
+      "stop_px": 147.95,
+      "tp1_px": 163.26,
+      "score": 4,
+      "adx": 25.3,
+      "entry_yes": true,
+      "entry_why": "Yes \u2014 uptrend, price holding at bullish support \u2014 an old price gap is acting as a floor underneath.",
+      "source": "watchlist"
+    },
     {
       "detected_at": "2026-12-23T21:02:47+00:00",
       "signal_bar_close": "2026-12-23T16:00:00-05:00",
