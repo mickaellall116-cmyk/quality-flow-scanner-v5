@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:04:00+00:00",
+  "updated_at": "2026-12-30T21:02:58+00:00",
   "timeframe": "4H",
   "source": "v37-watchlist-watcher",
   "watchlist": [
@@ -18,8 +18,22 @@
     "HOOD",
     "AMD"
   ],
-  "event_count": 81,
+  "event_count": 82,
   "events": [
+    {
+      "detected_at": "2026-12-30T21:02:53+00:00",
+      "signal_bar_close": "2026-12-30T16:00:00-05:00",
+      "symbol": "SPCX",
+      "timeframe": "4H",
+      "entry_px": 150.95,
+      "stop_px": 144.29,
+      "tp1_px": 159.83,
+      "score": 3,
+      "adx": 23.1,
+      "entry_yes": true,
+      "entry_why": "Yes \u2014 uptrend, price holding at the buy zone, right near its short-term average price.",
+      "source": "watchlist"
+    },
     {
       "detected_at": "2026-12-30T19:02:46+00:00",
       "signal_bar_close": "2026-12-30T13:30:00-05:00",
