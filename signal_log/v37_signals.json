@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T21:02:58+00:00",
+  "updated_at": "2026-12-30T22:02:54+00:00",
   "timeframe": "4H",
   "source": "v37-watchlist-watcher",
   "watchlist": [
@@ -18,7 +18,7 @@
     "HOOD",
     "AMD"
   ],
-  "event_count": 82,
+  "event_count": 83,
   "events": [
     {
       "detected_at": "2026-12-30T21:02:53+00:00",
@@ -32,6 +32,20 @@
       "adx": 23.1,
       "entry_yes": true,
       "entry_why": "Yes \u2014 uptrend, price holding at the buy zone, right near its short-term average price.",
+      "source": "watchlist"
+    },
+    {
+      "detected_at": "2026-12-30T22:02:46+00:00",
+      "signal_bar_close": "2026-12-30T16:00:00-05:00",
+      "symbol": "ANET",
+      "timeframe": "4H",
+      "entry_px": 233.26,
+      "stop_px": 225.5,
+      "tp1_px": 243.6,
+      "score": 4,
+      "adx": 44.1,
+      "entry_yes": false,
+      "entry_why": "No \u2014 volatility is too compressed right now (recent price ranges are tiny compared to normal). Moves that start from this kind of squeeze often fail.",
       "source": "watchlist"
     },
     {
