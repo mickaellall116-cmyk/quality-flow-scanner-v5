@@ -2,7 +2,7 @@
   "scanner": "Quality Flow Scanner V5.3",
   "scanner_version": "5.3",
   "rule_version": "2026-09-14-v3",
-  "generated_at": "2026-12-30T22:53:01.929018+00:00",
+  "generated_at": "2026-12-31T03:13:38.601284+00:00",
   "interval": "4h",
   "period": "180d",
   "signal_bar_close_at": "2026-12-30T16:00:00-05:00",
@@ -75,8 +75,8 @@
       "weekly_trend_confirmed": false,
       "confirmation_15m": true,
       "confirmation_15m_at": "2026-12-30T16:00:00-05:00",
-      "session_vwap_15m": 270.5999,
-      "confirmation_15m_rel_vol": 2.891,
+      "session_vwap_15m": 270.5996,
+      "confirmation_15m_rel_vol": 2.892,
       "risk_reward": 2.098,
       "validation_status": "WATCH/WAIT",
       "validation_reasons": [
@@ -87,5 +87,5 @@
   ],
   "source": "github-actions",
   "uses_closed_4h_candles": true,
-  "primary_candidates_frozen": false
+  "primary_candidates_frozen": true
 }
